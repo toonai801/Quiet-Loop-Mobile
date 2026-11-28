@@ -1,7 +1,9 @@
 const audio = (file) => "assets/audio/" + file;
 const art = (file) => "assets/art/art_" + file + ".webp";
 
+import {patterns} from "./patterns.js";
 export const sounds = [
+  ...patterns.map(p => ({...p, type:"pattern", art:"harmonic_drone"})),
   {id:"rain",name:"Soft rain",category:"Weather",file:"rain.m4a",art:"rain"},
   {id:"roof_rain",name:"Roof rain",category:"Weather",file:"roof_rain.m4a",art:"roof_rain"},
   {id:"heavy_rain",name:"Heavy rain",category:"Weather",file:"heavy_rain.m4a",art:"heavy_rain"},
@@ -83,7 +85,7 @@ export const sounds = [
 ].map((item) => ({
   ...item,
   audio: item.file ? audio(item.file) : null,
-  artwork: art(item.art || "moonlit_lake")
+  artwork: item.type==="pattern" ? "assets/art/pattern_"+item.mode+".svg" : art(item.art || "moonlit_lake")
 }));
 
 export const moods = [

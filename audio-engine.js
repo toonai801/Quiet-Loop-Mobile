@@ -46,7 +46,21 @@ export class QuietAudio {
     else fader.connect(panner);
     panner.connect(this.master);
     const layer = {sound, volume:clamp(volume), pan:sound.type === "binaural" ? 0 : clamp(pan,-1,1), inputGain, fader, panner, element:null, source:null, filter:null, toneNodes:[], ...(sound.type === "binaural" ? {toneBase:clamp(frequencySettings.toneBase ?? 174,100,960),beatHz:clamp(frequencySettings.beatHz ?? 2,.5,40)} : {})};
-    if (sound.audio) {
+    if (sound.type === "pattern") {
+      this.patternModule ??= ctx.audioWorklet.addModule("./pattern-voice.js").catch(error => {
+        this.patternModule = null;
+        throw error;
+      });
+      await this.patternModule;
+      if (this.layers.has(sound.id)) return this.layers.get(sound.id);
+      layer.source = new AudioWorkletNode(ctx,"quiet-pattern",{
+        numberOfInputs:0, numberOfOutputs:1, outputChannelCount:[2], processorOptions:sound
+      });
+      layer.speed = clamp(frequencySettings.speed ?? 1,.25,2);
+      layer.depth = clamp(frequencySettings.depth ?? 1);
+      layer.source.port.postMessage({speed:layer.speed,depth:layer.depth});
+      layer.source.connect(inputGain);
+    } else if (sound.audio) {
       const element = new Audio(sound.audio);
       element.preload = "auto";
       element.loop = true;
@@ -190,6 +204,7 @@ export class QuietAudio {
   }
 
   async startLayer(layer) {
+    if(layer.sound.type==="pattern"){ layer.source.port.postMessage("play"); return; }
     if (layer.element) {
       await layer.element.play();
     } else {
@@ -224,6 +239,7 @@ export class QuietAudio {
     this.master.gain.cancelScheduledValues(now);
     this.master.gain.setTargetAtTime(0, now, 0.06);
     for (const layer of this.layers.values()) {
+      if(layer.sound.type==="pattern"){ layer.source.port.postMessage("pause"); continue; }
       if (layer.element) {
         layer.element.pause();
       } else {
@@ -326,6 +342,7 @@ export class QuietAudio {
       for (const node of layer.toneNodes) { try { node.stop(); } catch {} }
       try { layer.source?.stop(); } catch {}
     }
+    if(layer.sound.type==="pattern"){layer.source.port.postMessage("stop");layer.source.disconnect();}
     layer.inputGain.disconnect(); layer.fader.disconnect(); layer.panner.disconnect();
     this.layers.delete(id);
   }
