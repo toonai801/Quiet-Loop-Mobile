@@ -1,4 +1,4 @@
-const SHELL_CACHE="quietloop-shell-v23",MEDIA_CACHE="quietloop-media-v3";
+const SHELL_CACHE="quietloop-shell-v24",MEDIA_CACHE="quietloop-media-v3";
 const SHELL=["./","./index.html","./beats.html","./studio.html","./open-board.js","./styles.css","./app.js","./practice.js","./voice-worker.js","./voice/speech.js","./voice/engine.js","./voice/english.json","./voice/config.json","./audio-engine.js","./catalog.js","./pattern-voice.js","./patterns.js","./manifest.webmanifest","./assets/quietloop-mark.svg","./assets/art/chant.svg","./assets/icons/quietloop-192.png","./assets/icons/quietloop-512.png","./CREDITS.md"];
 self.addEventListener("install",(event)=>{event.waitUntil(caches.open(SHELL_CACHE).then((cache)=>cache.addAll(SHELL.map((asset)=>new Request(asset,{cache:"reload"})))).then(()=>self.skipWaiting()));});
 self.addEventListener("activate",(event)=>{event.waitUntil(caches.keys().then((keys)=>Promise.all(keys.filter((key)=>![SHELL_CACHE,MEDIA_CACHE].includes(key)).map((key)=>caches.delete(key)))).then(()=>self.clients.claim()));});
