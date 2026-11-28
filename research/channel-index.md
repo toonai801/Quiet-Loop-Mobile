@@ -132,3 +132,16 @@ Fourteen public playlists contain 120 unique videos. The public uploads tab adds
 | [Active and Alert on the Beta Wave - 1hr Pure Binaural Beat Session at ~(23Hz)~ Intervals](https://youtu.be/UZySOM2YVGU) | 1:00:04 | The Binaural Pure Vibrations (110 hz Carrier) | 220 Hz, 23 Hz | [Thumbnail](https://i.ytimg.com/vi/UZySOM2YVGU/hqdefault.jpg) |
 | [The Power of Sound - TEASER](https://youtu.be/1rEylSq_OuU) | 0:04:45 | Channel uploads | — | [Thumbnail](https://i.ytimg.com/vi/1rEylSq_OuU/hqdefault.jpg) |
 | [Deep Sleep Music - 1.5 hr of Delta Sleep Music With a 174hz Solfeggio Tone at 1 hz Interval](https://youtu.be/sgwaxCIfhbk) | 1:29:31 | Channel uploads | — | [Thumbnail](https://i.ytimg.com/vi/sgwaxCIfhbk/hqdefault.jpg) |
+
+## Studio catalog coverage
+
+The channel-wide inventory on November 28, 2026 contains 121 uploads and 14 public playlists, with 122 distinct video IDs in their union. Total listed running time is about 459.5 hours. The channel exposed no Shorts or Streams tab. The adjacent catalog.json records title, duration, thumbnail, playlist memberships and listening status by video ID. An attempted request for audio from the originally shared video returned HTTP 403 from the media host. Full listening and timestamp annotations remain pending.
+
+| Studio starter | Creator reference | QuietLoop interpretation |
+|---|---|---|
+| Low tide | [Deep Theta Self Inducer](https://youtu.be/Llv1WrF7ZFI) | A 55 Hz base and 6 Hz difference with an additional stereo-motion layer. |
+| Gamma current | [Genius Mind Access](https://youtu.be/lyrJThjjF0g) | A 174/214 Hz pair with original harmonic and pulse layers. |
+| Night descent | [From Theta to Delta](https://youtu.be/tiPhHO0_b4Q) | A changing beat difference over an original sustained layer. |
+| Seven-tone passage | [The 7 Chakras](https://youtu.be/tgYibv9YVoQ) | A seven-pitch sequence with independent stereo motion. |
+
+These references are based on creator-provided production details. Timing, layer balances and combinations are original Studio settings.
