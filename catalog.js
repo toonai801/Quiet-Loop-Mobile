@@ -107,6 +107,7 @@ export const slideshowArt = [
   "kalimba","tuning_fork","fork_128","fork_256","brown_noise","pink_noise","white_noise","blue_noise","violet_noise","grey_noise"
 ].map((name) => ({src:art(name), name:name.replaceAll("_"," ")}));
 
+sounds.push({id:"words_practice",type:"chant",name:"Words & Chanting",category:"Voice",artwork:art("moonlit_lake")});
 export const mediaAssets = Array.from(new Set([
   ...sounds.filter((sound) => sound.audio).map((sound) => sound.audio),
   ...sounds.map((sound) => sound.artwork),

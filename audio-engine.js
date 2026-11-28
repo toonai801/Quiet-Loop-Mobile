@@ -1,3 +1,4 @@
+import {initialPractice,preparePractice,PracticePlayer} from "./practice.js";
 const clamp = (value, min = 0, max = 1) => Math.min(max, Math.max(min, Number(value) || 0));
 
 export class QuietAudio {
@@ -46,7 +47,7 @@ export class QuietAudio {
     else fader.connect(panner);
     panner.connect(this.master);
     const layer = {sound, volume:clamp(volume), pan:sound.type === "binaural" ? 0 : clamp(pan,-1,1), inputGain, fader, panner, element:null, source:null, filter:null, toneNodes:[], ...(sound.type === "binaural" ? {toneBase:clamp(frequencySettings.toneBase ?? 174,100,960),beatHz:clamp(frequencySettings.beatHz ?? 2,.5,40)} : {})};
-    if (sound.type === "pattern") {
+    if(sound.type==="chant"){layer.practice=structuredClone(frequencySettings.practice||initialPractice());layer.voice=new PracticePlayer(ctx,inputGain,layer.practice,await preparePractice(ctx,layer.practice));} else if (sound.type === "pattern") {
       this.patternModule ??= ctx.audioWorklet.addModule("./pattern-voice.js").catch(error => {
         this.patternModule = null;
         throw error;
@@ -206,6 +207,7 @@ export class QuietAudio {
   }
 
   async startLayer(layer) {
+    if(layer.voice){layer.voice.play();return}
     if(layer.sound.type==="pattern"){ layer.source.port.postMessage("play"); return; }
     if (layer.element) {
       await layer.element.play();
@@ -235,6 +237,7 @@ export class QuietAudio {
   }
 
   async pause() {
+    for(const layer of this.layers.values()) layer.voice?.pause();
     if (!this.context || !this.playing) return;
     this.playing = false;
     const now = this.context.currentTime;
@@ -339,6 +342,7 @@ export class QuietAudio {
       if (fade > 0) layer.fader.gain.linearRampToValueAtTime(0,now+fade);
     }
     if (fade > 0) await new Promise((resolve) => setTimeout(resolve,fade*1000));
+    layer.voice?.pause();
     if (layer.element) { layer.element.pause(); layer.element.removeAttribute("src"); layer.element.load(); }
     else {
       for (const node of layer.toneNodes) { try { node.stop(); } catch {} }
