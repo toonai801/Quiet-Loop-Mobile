@@ -56,9 +56,11 @@ export class QuietAudio {
       layer.source = new AudioWorkletNode(ctx,"quiet-pattern",{
         numberOfInputs:0, numberOfOutputs:1, outputChannelCount:[2], processorOptions:sound
       });
+      layer.carrier = clamp(frequencySettings.carrier ?? sound.base,40,1000);
+      layer.difference = clamp(frequencySettings.difference ?? sound.rate,.5,50);
       layer.speed = clamp(frequencySettings.speed ?? 1,.25,2);
       layer.depth = clamp(frequencySettings.depth ?? 1);
-      layer.source.port.postMessage({speed:layer.speed,depth:layer.depth});
+      layer.source.port.postMessage({speed:layer.speed,depth:layer.depth,base:layer.carrier,rate:layer.difference});
       layer.source.connect(inputGain);
     } else if (sound.audio) {
       const element = new Audio(sound.audio);

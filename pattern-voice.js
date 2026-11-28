@@ -10,7 +10,8 @@ class PatternVoice extends AudioWorkletProcessor {
     this.speed = this.depth = 1;
     this.port.onmessage = ({data}) => {
       if (typeof data === "string") this.state = data;
-      else { this.speed = data.speed; this.depth = data.depth; }
+      else { this.speed = data.speed; this.depth = data.depth;
+        if (["pair","layer"].includes(this.recipe.mode)) {this.recipe.base=data.base;this.recipe.rate=data.rate;} }
     };
   }
 
