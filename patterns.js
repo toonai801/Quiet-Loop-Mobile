@@ -286,5 +286,95 @@ export const patterns = [
     "mode": "sequence",
     "base": 396,
     "rate": 0
+  },
+  {
+    "id": "pattern_pan_174",
+    "name": "174 Hz · 1 Hz pan",
+    "category": "Stereo motion",
+    "mode": "pan",
+    "base": 174,
+    "rate": 1
+  },
+  {
+    "id": "pattern_pan_285",
+    "name": "285 Hz · 1 Hz pan",
+    "category": "Stereo motion",
+    "mode": "pan",
+    "base": 285,
+    "rate": 1
+  },
+  {
+    "id": "pattern_pan_396",
+    "name": "396 Hz · 1 Hz pan",
+    "category": "Stereo motion",
+    "mode": "pan",
+    "base": 396,
+    "rate": 1
+  },
+  {
+    "id": "pattern_pan_417",
+    "name": "417 Hz · 1 Hz pan",
+    "category": "Stereo motion",
+    "mode": "pan",
+    "base": 417,
+    "rate": 1
+  },
+  {
+    "id": "pattern_pan_528",
+    "name": "528 Hz · 1 Hz pan",
+    "category": "Stereo motion",
+    "mode": "pan",
+    "base": 528,
+    "rate": 1
+  },
+  {
+    "id": "pattern_pan_639",
+    "name": "639 Hz · 1 Hz pan",
+    "category": "Stereo motion",
+    "mode": "pan",
+    "base": 639,
+    "rate": 1
+  },
+  {
+    "id": "pattern_pan_741",
+    "name": "741 Hz · 1 Hz pan",
+    "category": "Stereo motion",
+    "mode": "pan",
+    "base": 741,
+    "rate": 1
+  },
+  {
+    "id": "pattern_pan_852",
+    "name": "852 Hz · 1 Hz pan",
+    "category": "Stereo motion",
+    "mode": "pan",
+    "base": 852,
+    "rate": 1
+  },
+  {
+    "id": "pattern_pan_963",
+    "name": "963 Hz · 1 Hz pan",
+    "category": "Stereo motion",
+    "mode": "pan",
+    "base": 963,
+    "rate": 1
+  },
+  {
+    "id": "pattern_delta_to_gamma",
+    "name": "Delta to gamma and back",
+    "category": "Evolving",
+    "mode": "drift",
+    "base": 110,
+    "rate": 1,
+    "end": 40
+  },
+  {
+    "id": "pattern_gamma_to_delta",
+    "name": "Gamma to delta and back",
+    "category": "Evolving",
+    "mode": "drift",
+    "base": 110,
+    "rate": 40,
+    "end": 1
   }
 ];

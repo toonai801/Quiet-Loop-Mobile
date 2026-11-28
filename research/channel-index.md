@@ -2,6 +2,12 @@
 
 Listings from the public playlists. Repeated video IDs are grouped. Frequency labels and production details come from the creator. Audio measurements are unavailable.
 
+Fourteen public playlists contain 120 unique videos. The public uploads tab adds two more. A dash means a channel description did not supply a frequency that could be extracted. The frequency column does not distinguish carrier, interval, pan, or harmonic key.
+
+**What the artwork adds.** The pure Solfeggio covers show the same pitch on both sides with a 1 Hz pan cue. A 174 Hz tone panned at 1 Hz and a 174/214 Hz binaural pair are distinct recipes. The variable-frequency covers label changes from theta to delta and between delta and gamma. The chakra covers progress through seven colors and then combine them. The app uses original wave diagrams as the family cue and allows ambience under any recipe.
+
+**Reference limits.** Several covers illustrate artistic intent without specifying pulse depth, timing, or fades. Some printed intervals are internally inconsistent. The app uses its own timed oscillators and transitions. Steady tones, moving tones and binaural intervals each have separate presets.
+
 | Track | Duration | Playlists | Frequencies in description | Artwork |
 |---|---|---|---|---|
 | [The Astral Projection Realm - 7 Hz Theta Binaural Beat - Magnified Travel Experience](https://youtu.be/CldXMf99MDg) | 8:18:29 | The THETA Frequencies!, Meditation Tracks | — | [Thumbnail](https://i.ytimg.com/vi/CldXMf99MDg/hqdefault.jpg) |
@@ -124,3 +130,5 @@ Listings from the public playlists. Repeated video IDs are grouped. Frequency la
 | [Consciousness on The Sigma Wave - 1hr Pure Binaural Beat Session at ~(13Hz)~ Intervals](https://youtu.be/4hg4lfOKM5w) | 1:00:08 | The Binaural Pure Vibrations (110 hz Carrier) | — | [Thumbnail](https://i.ytimg.com/vi/4hg4lfOKM5w/hqdefault.jpg) |
 | [Reduce Anxiety on The SMR Wave - 1hr Pure Binaural Beat Session at ~(14.5Hz)~ Intervals](https://youtu.be/Z9HXa8Z5wIE) | 1:00:08 | The Binaural Pure Vibrations (110 hz Carrier) | — | [Thumbnail](https://i.ytimg.com/vi/Z9HXa8Z5wIE/hqdefault.jpg) |
 | [Active and Alert on the Beta Wave - 1hr Pure Binaural Beat Session at ~(23Hz)~ Intervals](https://youtu.be/UZySOM2YVGU) | 1:00:04 | The Binaural Pure Vibrations (110 hz Carrier) | 220 Hz, 23 Hz | [Thumbnail](https://i.ytimg.com/vi/UZySOM2YVGU/hqdefault.jpg) |
+| [The Power of Sound - TEASER](https://youtu.be/1rEylSq_OuU) | 0:04:45 | Channel uploads | — | [Thumbnail](https://i.ytimg.com/vi/1rEylSq_OuU/hqdefault.jpg) |
+| [Deep Sleep Music - 1.5 hr of Delta Sleep Music With a 174hz Solfeggio Tone at 1 hz Interval](https://youtu.be/sgwaxCIfhbk) | 1:29:31 | Channel uploads | — | [Thumbnail](https://i.ytimg.com/vi/sgwaxCIfhbk/hqdefault.jpg) |

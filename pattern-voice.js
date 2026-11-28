@@ -29,7 +29,7 @@ class PatternVoice extends AudioWorkletProcessor {
         const blend = Math.max(0,(position-index)*30-29);
         hz = pitches[index] + (pitches[(index+1)%7]-pitches[index])*blend;
       }
-      const beat = mode === "drift" ? 4+2*Math.cos(tau*t/120)
+      const beat = mode === "drift" ? (rate+(this.recipe.end ?? 2))/2+(rate-(this.recipe.end ?? 2))/2*Math.cos(tau*t/120)
         : (mode === "pair" || mode === "layer") ? rate : 0;
       let l = Math.sin(this.leftPhase)*0.24;
       let r = Math.sin(this.rightPhase)*0.24;
@@ -38,7 +38,7 @@ class PatternVoice extends AudioWorkletProcessor {
         l *= gain;
         r *= gain;
       } else if (mode === "pan" || mode === "layer") {
-        const motion = this.depth*Math.sin(tau*t*0.25);
+        const motion = this.depth*Math.sin(tau*t*(mode === "pan" ? rate : 0.25));
         if (mode === "pan") {
           l *= 0.65-0.35*motion;
           r *= 0.65+0.35*motion;
