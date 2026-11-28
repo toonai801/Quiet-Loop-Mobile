@@ -145,6 +145,7 @@ function setupStudio(){
   }
   exactControl($("#master-volume"),$(".stage-volume"),"Master");
   renderPractice();
+  $("#screen-listen").inert=false;
 }
 function renderPractice(){
   const practice=data.practice,host=$("#chant-editor");host.replaceChildren();
