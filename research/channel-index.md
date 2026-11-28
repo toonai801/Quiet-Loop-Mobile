@@ -145,3 +145,5 @@ The channel-wide inventory on November 28, 2026 contains 121 uploads and 14 publ
 | Seven-tone passage | [The 7 Chakras](https://youtu.be/tgYibv9YVoQ) | A seven-pitch sequence with independent stereo motion. |
 
 These references are based on creator-provided production details. Timing, layer balances and combinations are original Studio settings.
+
+All 122 thumbnail images were inspected. The visual notes and description topics are recorded per work in catalog.json. Independent media requests for the Low tide, Night descent and Seven-tone passage references also returned HTTP 403. The timing and sound of these works remain unverified.

@@ -18,7 +18,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "60.00 Hz, 63.69 Hz, 3.69 Hz"
+      "creator_frequency_labels": "60.00 Hz, 63.69 Hz, 3.69 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "LH2ViH4ucsw",
@@ -31,7 +36,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "55 Hz, 95 Hz, 40 Hz"
+      "creator_frequency_labels": "55 Hz, 95 Hz, 40 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "KZZiMIMQNPI",
@@ -44,7 +54,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "110 Hz, 120 Hz, 10 Hz"
+      "creator_frequency_labels": "110 Hz, 120 Hz, 10 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "5tmkTqPHCGw",
@@ -57,7 +72,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "111 Hz, 151 Hz, 40 Hz"
+      "creator_frequency_labels": "111 Hz, 151 Hz, 40 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "tgYibv9YVoQ",
@@ -70,7 +90,19 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "A color-coded chakra emblem or spectrum organizes the cover.",
-      "creator_frequency_labels": "174 Hz, 963 Hz"
+      "creator_frequency_labels": "174 Hz, 963 Hz",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": [
+        "00:00",
+        "00:30",
+        "30:04",
+        "01:00:06",
+        "01:30:03",
+        "02:00:06",
+        "02:30:07",
+        "03:00:09"
+      ]
     },
     {
       "id": "JJnbU_JKyIw",
@@ -84,7 +116,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "111 Hz, 151 Hz, 40 Hz, 25 Hz"
+      "creator_frequency_labels": "111 Hz, 151 Hz, 40 Hz, 25 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "RO2GXylrKrU",
@@ -98,7 +135,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "111 Hz, 111.5 Hz, 0.5 Hz"
+      "creator_frequency_labels": "111 Hz, 111.5 Hz, 0.5 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "jL06YO_PgSo",
@@ -112,7 +154,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "6 Hz, 174 Hz, 180 Hz"
+      "creator_frequency_labels": "6 Hz, 174 Hz, 180 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "BY-HIQYHWAc",
@@ -125,7 +172,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "285 Hz, 296 Hz, 11 Hz"
+      "creator_frequency_labels": "285 Hz, 296 Hz, 11 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "HSWN7zo4n4c",
@@ -138,7 +190,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "273 Hz, 277 Hz, 4 Hz"
+      "creator_frequency_labels": "273 Hz, 277 Hz, 4 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "7fTie2Gp-Bk",
@@ -152,7 +209,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Planetary imagery is paired with a single labeled pitch.",
-      "creator_frequency_labels": "221.23 Hz"
+      "creator_frequency_labels": "221.23 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "AccgpndjI-8",
@@ -165,7 +227,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "432 Hz, 472 Hz, 40 Hz"
+      "creator_frequency_labels": "432 Hz, 472 Hz, 40 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "cRXsBXBE2xs",
@@ -179,7 +246,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "174 Hz, 175 Hz, 1 Hz"
+      "creator_frequency_labels": "174 Hz, 175 Hz, 1 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "He7ywzvFud8",
@@ -192,7 +264,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "A color-coded chakra emblem or spectrum organizes the cover.",
-      "creator_frequency_labels": "963 Hz"
+      "creator_frequency_labels": "963 Hz",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "dcgsCsfW0uo",
@@ -205,7 +280,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "85 Hz, 125 Hz, 40 Hz"
+      "creator_frequency_labels": "85 Hz, 125 Hz, 40 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "5fmS6L-e-qc",
@@ -218,7 +298,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "153 Hz, 155 Hz, 2 Hz"
+      "creator_frequency_labels": "153 Hz, 155 Hz, 2 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "SdxLvV-WTpw",
@@ -232,7 +317,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "111 Hz, 117 Hz, 6 Hz"
+      "creator_frequency_labels": "111 Hz, 117 Hz, 6 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "UGJR5djjEkE",
@@ -245,7 +335,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "A color-coded chakra emblem or spectrum organizes the cover.",
-      "creator_frequency_labels": "852 Hz"
+      "creator_frequency_labels": "852 Hz",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "t15wiwKpM8M",
@@ -258,7 +351,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Planetary imagery is paired with a single labeled pitch.",
-      "creator_frequency_labels": "144.72 Hz"
+      "creator_frequency_labels": "144.72 Hz",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "YXlfSVnWHxA",
@@ -271,7 +367,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "111 Hz, 125 Hz, 14 Hz"
+      "creator_frequency_labels": "111 Hz, 125 Hz, 14 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "DfdgiB-X3Qg",
@@ -284,7 +385,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "111 Hz, 151 Hz, 40 Hz"
+      "creator_frequency_labels": "111 Hz, 151 Hz, 40 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "dnnLrb24uHM",
@@ -297,7 +403,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "A color-coded chakra emblem or spectrum organizes the cover.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "uwACCSN6LYA",
@@ -310,7 +419,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "220 Hz, 260 Hz, 40 Hz"
+      "creator_frequency_labels": "220 Hz, 260 Hz, 40 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "smJK0qL0acg",
@@ -323,7 +437,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "423 Hz"
+      "creator_frequency_labels": "423 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "D8ek-vfT0eM",
@@ -336,7 +455,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "100 Hz, 107 Hz, 7 Hz"
+      "creator_frequency_labels": "100 Hz, 107 Hz, 7 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "c6OC_W5B0_o",
@@ -349,7 +473,13 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Noise is identified by its color or texture.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [
+        "pan",
+        "noise"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "pYxJ0NLTKzU",
@@ -362,7 +492,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "A color-coded chakra emblem or spectrum organizes the cover.",
-      "creator_frequency_labels": "639 Hz"
+      "creator_frequency_labels": "639 Hz",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "Z-43uwRmAuA",
@@ -376,7 +509,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "55 Hz, 55.5 Hz, 0.5 Hz"
+      "creator_frequency_labels": "55 Hz, 55.5 Hz, 0.5 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "NBDkcMgCm3o",
@@ -389,7 +527,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "174 Hz, 214 Hz, 40 Hz"
+      "creator_frequency_labels": "174 Hz, 214 Hz, 40 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "NSskKRoTpMg",
@@ -402,7 +545,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "A color-coded chakra emblem or spectrum organizes the cover.",
-      "creator_frequency_labels": "528 Hz"
+      "creator_frequency_labels": "528 Hz",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "3czEfjnScgM",
@@ -416,7 +562,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "Vflgr3lJnCM",
@@ -429,7 +580,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "A color-coded chakra emblem or spectrum organizes the cover.",
-      "creator_frequency_labels": "417 Hz"
+      "creator_frequency_labels": "417 Hz",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "TVNciuZac3I",
@@ -442,7 +596,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "110 Hz, 150 Hz, 40 Hz"
+      "creator_frequency_labels": "110 Hz, 150 Hz, 40 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "G4v9Cqp_XYc",
@@ -455,7 +614,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "82 Hz, 92 Hz, 10 Hz"
+      "creator_frequency_labels": "82 Hz, 92 Hz, 10 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "ffSi7ytv7Dw",
@@ -468,7 +632,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "A color-coded chakra emblem or spectrum organizes the cover.",
-      "creator_frequency_labels": "396 Hz"
+      "creator_frequency_labels": "396 Hz",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "OyxiZmCIVi0",
@@ -481,7 +648,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "528 Hz, 570 Hz, 42 Hz"
+      "creator_frequency_labels": "528 Hz, 570 Hz, 42 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "CpHPDuM5QtI",
@@ -495,7 +667,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "110 Hz, 111 Hz, 1 Hz"
+      "creator_frequency_labels": "110 Hz, 111 Hz, 1 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "CldXMf99MDg",
@@ -509,7 +686,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "lyrJThjjF0g",
@@ -522,7 +704,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "174 Hz, 214 Hz, 40 Hz"
+      "creator_frequency_labels": "174 Hz, 214 Hz, 40 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "CJo5S9yN4As",
@@ -536,7 +723,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "55 Hz, 61 Hz, 6 Hz, 174 Hz"
+      "creator_frequency_labels": "55 Hz, 61 Hz, 6 Hz, 174 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "NcgWPwoxq0M",
@@ -550,7 +742,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "963 Hz, 963.5 Hz, 0.5 Hz"
+      "creator_frequency_labels": "963 Hz, 963.5 Hz, 0.5 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "--8LDyqSuKM",
@@ -564,7 +761,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "115 Hz, 116.5 Hz, 1.5 Hz"
+      "creator_frequency_labels": "115 Hz, 116.5 Hz, 1.5 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "91P7B29LPag",
@@ -577,7 +779,13 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "111 Hz, 174 Hz, 285 Hz"
+      "creator_frequency_labels": "111 Hz, 174 Hz, 285 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural",
+        "voice or words mentioned"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "85jKeV65tao",
@@ -591,7 +799,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "464 Hz, 464.5 Hz, 0.5 Hz"
+      "creator_frequency_labels": "464 Hz, 464.5 Hz, 0.5 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "AjQfr_38eUU",
@@ -606,7 +819,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "The scene or text introduces a meditation, lecture or music session.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "ztQt0qNudYM",
@@ -619,7 +837,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "130 Hz, 141 Hz, 11 Hz"
+      "creator_frequency_labels": "130 Hz, 141 Hz, 11 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "GMNbtzxzEfA",
@@ -632,7 +855,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "The scene or text introduces a meditation, lecture or music session.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "QpvbZOgO3Y4",
@@ -645,7 +871,13 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "285 Hz, 325 Hz, 40 Hz"
+      "creator_frequency_labels": "285 Hz, 325 Hz, 40 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural",
+        "voice or words mentioned"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "JX1_7zexZTk",
@@ -659,7 +891,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "ecx1DGlXs8c",
@@ -673,7 +910,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "jOT1woUVZC4",
@@ -687,7 +929,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "lzAXiYSaXHk",
@@ -701,7 +948,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "JLCBR_Pq_2k",
@@ -714,7 +966,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "285 Hz"
+      "creator_frequency_labels": "285 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "FtJyC9Bq9TE",
@@ -728,7 +985,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "1 Hz"
+      "creator_frequency_labels": "1 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "1XOmnSqUMM8",
@@ -741,7 +1003,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "The scene or text introduces a meditation, lecture or music session.",
-      "creator_frequency_labels": "1 Hz"
+      "creator_frequency_labels": "1 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "GjzEXa4ORJE",
@@ -755,7 +1022,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "1 Hz"
+      "creator_frequency_labels": "1 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "oCZfIECnpug",
@@ -768,7 +1040,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "432 Hz"
+      "creator_frequency_labels": "432 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "pvm0Pq-B0TI",
@@ -781,7 +1058,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "174 Hz"
+      "creator_frequency_labels": "174 Hz",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "6vFIWpuHeHw",
@@ -794,7 +1074,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "0Wg8ixbnjY4",
@@ -807,7 +1092,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "q-b-c7k_V1E",
@@ -821,7 +1109,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "fd_MDZZArrM",
@@ -834,7 +1125,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "td-TPv_-xx4",
@@ -848,7 +1142,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "AplTkEt59ok",
@@ -862,7 +1159,13 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "110 Hz, 0.5 Hz"
+      "creator_frequency_labels": "110 Hz, 0.5 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural",
+        "voice or words mentioned"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "4vxP1lt1NQk",
@@ -876,7 +1179,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "Sq-TNC4cE-Y",
@@ -890,7 +1196,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "220 Hz, 0.5 Hz"
+      "creator_frequency_labels": "220 Hz, 0.5 Hz",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "9hZ1DhpX5Ko",
@@ -903,7 +1212,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "iw2HynDAt5k",
@@ -917,7 +1229,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "110 Hz, 50 Hz"
+      "creator_frequency_labels": "110 Hz, 50 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "wwP-AEZ5lLY",
@@ -931,7 +1248,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "SHZhvB_ef74",
@@ -945,7 +1265,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "5HPzzQ0Y2QI",
@@ -959,7 +1282,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "P4w_C6Hm_4o",
@@ -972,7 +1298,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "rCUz-p4aaMY",
@@ -985,7 +1314,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "852 Hz"
+      "creator_frequency_labels": "852 Hz",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "Sq1QCV-M-fw",
@@ -998,7 +1330,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "396 Hz"
+      "creator_frequency_labels": "396 Hz",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "pY9T4MfDcqE",
@@ -1012,7 +1347,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "963 Hz"
+      "creator_frequency_labels": "963 Hz",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "OSnHyVc1WYE",
@@ -1025,7 +1363,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "528 Hz"
+      "creator_frequency_labels": "528 Hz",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "-cPM3zQmMsk",
@@ -1039,7 +1380,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "YQ6Ya5I338I",
@@ -1053,7 +1397,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "174 Hz"
+      "creator_frequency_labels": "174 Hz",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "isUUiOfEqQY",
@@ -1066,7 +1413,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "The ISO series labels an isochronic tone above headphone imagery.",
-      "creator_frequency_labels": "528 Hz"
+      "creator_frequency_labels": "528 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "isochronic pulse"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "AiQ2dV6m1ig",
@@ -1079,7 +1431,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "The ISO series labels an isochronic tone above headphone imagery.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [
+        "isochronic pulse"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "357PX15F0Gs",
@@ -1093,7 +1450,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "The ISO series labels an isochronic tone above headphone imagery.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [
+        "isochronic pulse"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "qenhOnpj9VM",
@@ -1107,7 +1469,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "The ISO series labels an isochronic tone above headphone imagery.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [
+        "isochronic pulse"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "HQPbdbiKIZg",
@@ -1121,7 +1488,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "The ISO series labels an isochronic tone above headphone imagery.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [
+        "isochronic pulse"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "VIIEnKWCSHI",
@@ -1134,7 +1506,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "Jx2clgKOpKM",
@@ -1147,7 +1524,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "-9UwxZGMLtg",
@@ -1160,7 +1542,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "j0n4olVPmwg",
@@ -1174,7 +1561,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "A graph and changing interval labels depict variation over time.",
-      "creator_frequency_labels": "110 Hz, 111 Hz, 150 Hz, 1 Hz, 40 Hz"
+      "creator_frequency_labels": "110 Hz, 111 Hz, 150 Hz, 1 Hz, 40 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "VWicBkDh_FQ",
@@ -1188,7 +1580,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "A graph and changing interval labels depict variation over time.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "0iVZtOyjYig",
@@ -1202,7 +1599,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "A graph and changing interval labels depict variation over time.",
-      "creator_frequency_labels": "55 Hz, 95 Hz, 56 Hz, 40 Hz, 1 Hz"
+      "creator_frequency_labels": "55 Hz, 95 Hz, 56 Hz, 40 Hz, 1 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "tiPhHO0_b4Q",
@@ -1216,7 +1618,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "A graph and changing interval labels depict variation over time.",
-      "creator_frequency_labels": "55 Hz, 61 Hz, 56 Hz, 6 Hz, 1 Hz"
+      "creator_frequency_labels": "55 Hz, 61 Hz, 56 Hz, 6 Hz, 1 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "1rEylSq_OuU",
@@ -1227,7 +1634,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "A photographic title cover introduces a sound series.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "9QRMe3roF9g",
@@ -1240,7 +1650,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "110 Hz, 23 Hz"
+      "creator_frequency_labels": "110 Hz, 23 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "XcCdt5LrnOY",
@@ -1254,7 +1669,13 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "55 Hz, 3 Hz"
+      "creator_frequency_labels": "55 Hz, 3 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural",
+        "voice or words mentioned"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "3tuRlZP5pGI",
@@ -1267,7 +1688,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "55 Hz, 13 Hz"
+      "creator_frequency_labels": "55 Hz, 13 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "EYaNGdn_H58",
@@ -1281,7 +1707,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "The scene or text introduces a meditation, lecture or music session.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "eNhrWDXZFE4",
@@ -1295,7 +1726,13 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "55 Hz, 1 Hz"
+      "creator_frequency_labels": "55 Hz, 1 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural",
+        "voice or words mentioned"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "QM5nagEHWGI",
@@ -1309,7 +1746,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "110 Hz, 40 Hz"
+      "creator_frequency_labels": "110 Hz, 40 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "Llv1WrF7ZFI",
@@ -1323,7 +1765,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "55 Hz, 6 Hz"
+      "creator_frequency_labels": "55 Hz, 6 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "sgwaxCIfhbk",
@@ -1334,7 +1781,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "The scene or text introduces a meditation, lecture or music session.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "KQlxIX9Bp7E",
@@ -1347,7 +1799,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "The scene or text introduces a meditation, lecture or music session.",
-      "creator_frequency_labels": "417 Hz, 1 Hz"
+      "creator_frequency_labels": "417 Hz, 1 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "Asd9aJJTCKU",
@@ -1360,7 +1817,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Inspect the artwork alongside the title for left/right channel cues, waveform or session imagery.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [
+        "noise"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "VkJ4NuNietw",
@@ -1373,7 +1835,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Noise is identified by its color or texture.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [
+        "noise"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "2A_rRBvfJIs",
@@ -1386,7 +1853,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Noise is identified by its color or texture.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [
+        "noise"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "s_vmxzR2HvM",
@@ -1399,7 +1871,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Noise is identified by its color or texture.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [
+        "noise"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "i9iFIACBEhY",
@@ -1412,7 +1889,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Matching left/right pitch labels flank a centered 1 Hz pan cue.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "eEE9v4zi1yc",
@@ -1425,7 +1905,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Matching left/right pitch labels flank a centered 1 Hz pan cue.",
-      "creator_frequency_labels": "285 Hz"
+      "creator_frequency_labels": "285 Hz",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "CxsienkvXFQ",
@@ -1438,7 +1921,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Matching left/right pitch labels flank a centered 1 Hz pan cue.",
-      "creator_frequency_labels": "396 Hz"
+      "creator_frequency_labels": "396 Hz",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "VA8gwyjkQNY",
@@ -1451,7 +1937,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Matching left/right pitch labels flank a centered 1 Hz pan cue.",
-      "creator_frequency_labels": "417 Hz"
+      "creator_frequency_labels": "417 Hz",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "bfnwvR3-A1I",
@@ -1464,7 +1953,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Matching left/right pitch labels flank a centered 1 Hz pan cue.",
-      "creator_frequency_labels": "528 Hz"
+      "creator_frequency_labels": "528 Hz",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "5vm_wxsdwso",
@@ -1477,7 +1969,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Matching left/right pitch labels flank a centered 1 Hz pan cue.",
-      "creator_frequency_labels": "639 Hz"
+      "creator_frequency_labels": "639 Hz",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "XU2Qz-h3520",
@@ -1490,7 +1985,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Matching left/right pitch labels flank a centered 1 Hz pan cue.",
-      "creator_frequency_labels": "741 Hz"
+      "creator_frequency_labels": "741 Hz",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "Q0KYAeAKjlc",
@@ -1503,7 +2001,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Matching left/right pitch labels flank a centered 1 Hz pan cue.",
-      "creator_frequency_labels": "852 Hz"
+      "creator_frequency_labels": "852 Hz",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "Qos6p1K8-Vg",
@@ -1516,7 +2017,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Matching left/right pitch labels flank a centered 1 Hz pan cue.",
-      "creator_frequency_labels": "963 Hz"
+      "creator_frequency_labels": "963 Hz",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "FfP_588rXw0",
@@ -1530,7 +2034,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Left/right frequencies flank a named beat difference and headphone image.",
-      "creator_frequency_labels": "1 Hz"
+      "creator_frequency_labels": "1 Hz",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "luLogB58gQo",
@@ -1544,7 +2051,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Left/right frequencies flank a named beat difference and headphone image.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "m4n9QW9dtb8",
@@ -1558,7 +2068,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Left/right frequencies flank a named beat difference and headphone image.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "2N-QqBFfMpk",
@@ -1571,7 +2084,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Left/right frequencies flank a named beat difference and headphone image.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "4hg4lfOKM5w",
@@ -1584,7 +2100,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Left/right frequencies flank a named beat difference and headphone image.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "Z9HXa8Z5wIE",
@@ -1597,7 +2116,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Left/right frequencies flank a named beat difference and headphone image.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "UZySOM2YVGU",
@@ -1610,7 +2132,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Left/right frequencies flank a named beat difference and headphone image.",
-      "creator_frequency_labels": "220 Hz, 23 Hz"
+      "creator_frequency_labels": "220 Hz, 23 Hz",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     },
     {
       "id": "MDJC16ShEDM",
@@ -1624,7 +2151,10 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "Left/right frequencies flank a named beat difference and headphone image.",
-      "creator_frequency_labels": "40 Hz"
+      "creator_frequency_labels": "40 Hz",
+      "description_review": "checked",
+      "description_topics": [],
+      "chapter_marks_in_description": []
     },
     {
       "id": "-FuV-z2TydA",
@@ -1638,7 +2168,12 @@
       "listening_status": "pending",
       "thumbnail_review": "reviewed",
       "visual_note": "The scene or text introduces a meditation, lecture or music session.",
-      "creator_frequency_labels": "—"
+      "creator_frequency_labels": "—",
+      "description_review": "checked",
+      "description_topics": [
+        "binaural"
+      ],
+      "chapter_marks_in_description": []
     }
   ]
 }
