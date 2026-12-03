@@ -174,7 +174,7 @@ function renderPractice(){
     const id="words_practice";const draft=structuredClone(practice);
     if(!draft.phrases.some(t=>t.trim()))throw Error("Enter a phrase first.");
     const old=engine.layers.get(id);const volume=old?.volume??data.volumes[id]??.65;
-    if(old)await engine.remove(id,0);
+    if(old)await engine.remove(id,0.2);
     await engine.add(soundById(id),volume,0,{practice:draft});
     if(play)await engine.play();
     setScreen("mix");renderPlayer();
@@ -193,7 +193,7 @@ function renderSessions(){
     ["Seven-tone passage","Changing pitches over a slow stereo tide",[["pattern_sequence",.25],["pattern_pan",.12]]]
   ];
   async function apply(layers){
-    for(const [id,layer] of [...engine.layers])if(layer.sound.type==="pattern")await engine.remove(id,0);
+    for(const [id,layer] of [...engine.layers])if(layer.sound.type==="pattern")await engine.remove(id,0.2);
     for(const part of layers)await engine.add(soundById(part.id),part.volume,part.pan??0,part);
     state.mood=null;renderPlayer();
   }
