@@ -1,3 +1,7 @@
 .DS_Store
 Thumbs.db
 desktop.ini
+# Pocket TTS model/voice binaries (served locally, not tracked in git)
+voice-pocket/models/
+voice-pocket/presets/
+voice-pocket/ort/*.wasm

@@ -199,6 +199,12 @@ function renderPractice(){
     input.onchange=()=>{if(input.value!==""&&input.checkValidity())practice[key]=Number(input.value);input.value=practice[key];saveData()};
     label.append(input);settings.append(label);
   }
+  const voiceLabel=document.createElement("label"),voiceSelect=document.createElement("select");
+  voiceLabel.textContent="Voice";voiceSelect.setAttribute("aria-label","Chant voice");
+  for(const [value,name] of [["charles","Charles"],["eve","Eve"]]){const option=document.createElement("option");option.value=value;option.textContent=name;voiceSelect.append(option);}
+  voiceSelect.value=practice.voice??"charles";
+  voiceSelect.onchange=()=>{practice.voice=voiceSelect.value;saveData()};
+  voiceLabel.append(voiceSelect);settings.append(voiceLabel);
   async function prepare(play){
     const id="words_practice";const draft=structuredClone(practice);
     if(!draft.phrases.some(t=>t.trim()))throw Error("Enter a phrase first.");
