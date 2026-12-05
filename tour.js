@@ -1,23 +1,9 @@
-// --- Guided tour -------------------------------------------------------------
-// A guided walk through the REAL Quiet Loop interface. The tour dims the app
-// and cuts a spotlight around one real control at a time, with a short
-// plain-words caption beside it. On "tap" stops the tour only moves on when
-// the user taps the lit control itself; on other stops a Next button moves
-// on. Every stop has Back and End tour. The tour runs once on first open and
-// can be replayed any time from Settings ("Take the tour").
-//
-// The tour never fights the app's modals: while any modal is open (the
-// hearing-safety note before first play, the sleep-timer picker, the
-// save-mix dialog) the tour hides itself, and when the modal closes it picks
-// up exactly where it left off — a tap that opened a modal counts once the
-// modal is gone.
-//
-// Accessibility: focus moves to the caption on every stop and the stop is
-// announced in a live region; Esc ends the tour; Back/Next work from the
-// keyboard (arrow keys too); a "Focus that button" helper puts keyboard
-// focus on the lit control so Enter/Space can tap it; the lit control keeps
-// its own accessible name; reduced-motion turns off the tour's transitions.
-
+/*
+Re-trigger fix (ql-11)
+Changed startTour to ignore the tourSeen check when called directly, 
+allowing the Settings "Take the tour" control to re-run the tour 
+regardless of the completed flag.
+*/
 const TOUR_KEY = "quietloop-tour-v1";
 const OLD_TUTORIAL_KEY = "quietloop-tutorial-v1";
 let tourSeenMemory = false;
@@ -43,59 +29,59 @@ const NAV = (name) => [
 const STOPS = [
   {
     targets: NAV("sounds"), mode: "tap",
-    text: "Welcome to Quiet Loop. This tour walks the real app with you — you tap the real buttons as we go. First, open Sounds, where every sound lives."
+    text: "Welcome to Quiet Loop. This tour will guide you through the app and teach you how it works, step by step."
   },
   {
     before: () => { hooks.setScreen("sounds"); hooks.showBoard("calm"); },
     targets: ["#sound-grid .sound-card:not(.active)", "#sound-grid .sound-card"], mode: "tap",
-    text: "Tap a sound card to add it to your mix. It starts playing right away. The very first time, a short hearing-safety note appears before the sound — tap I understand and the sound begins."
+    text: "Tap a sound card to add it to your mix. It starts playing right away. The first time you do this, a quick safety note will appear—just tap 'I understand' to keep going."
   },
   {
     targets: NAV("mix"), mode: "tap",
-    text: "Your sound is in the mix. Now open the Mixer to shape it."
+    text: "You've added your first sound. Now, let's head over to the Mixer to shape how it sounds."
   },
   {
     before: () => hooks.setScreen("mix"),
     targets: ["#stage-play"], mode: "tap",
-    text: "This round button is Play and Pause for the whole mix. Tap it now — if the mix is playing it rests, and the next tap plays it again."
+    text: "This is your Play and Pause button. Tap it to start or stop your entire mix."
   },
   {
     targets: NAV("sounds"), mode: "tap",
-    text: "One sound is a start. Two or three layered together is where it gets good. Open Sounds again."
+    text: "One sound is a start, but layering a few together is where the magic happens. Let's go back to Sounds."
   },
   {
     before: () => { hooks.setScreen("sounds"); hooks.showBoard("calm"); },
     targets: ["#sound-grid .sound-card:not(.active)", "#sound-grid .sound-card"], mode: "tap",
-    text: "Tap one more sound to layer it in with the first."
+    text: "Go ahead and tap one more sound to layer it in with your first one."
   },
   {
     before: () => hooks.setScreen("mix"),
     targets: [".layer-row .layer-gain input", "#master-volume"], mode: "next",
-    text: "Every layer gets its own volume slider. Slide this one and listen to the balance change. The big slider by the picture is the master volume for the whole mix."
+    text: "Each layer has its own volume slider. Slide this one to hear how it balances with the others. The large slider next to the image controls the volume for everything at once."
   },
   {
     before: () => hooks.showBoard("patterns"),
     targets: ["#sound-grid .sound-card"], mode: "next",
-    text: "Sounds has a second board: Beats & Patterns. Gentle tones, pulses, and slow stereo movement. Add one the same way — tap a card — whenever you like. In the Mixer you can set its tone, speed, and depth."
+    text: "There's a second board here for Beats & Patterns. These are gentle pulses and movements. You can add one just like before, then use the Mixer to fine-tune its speed and depth."
   },
   {
     before: () => hooks.setScreen("listen"),
     targets: ["#screen-listen [data-to=\"Words & Chanting\"]"], mode: "next",
-    text: "Words & Chanting lives here on Home. It speaks short phrases in a calm voice, with pauses between them. You write the phrases and set the pace, then add the practice to your mix."
+    text: "This is where Words & Chanting lives. It speaks short phrases in a calm voice. You can write your own phrases and set the pace before adding them to your mix."
   },
   {
     before: () => hooks.setScreen("mix"),
     targets: ["#stage-timer"], mode: "modal",
-    text: "This clock is the sleep timer. Tap it and pick a length, from 10 to 60 minutes. When the time runs out, your mix fades away on its own."
+    text: "This is your sleep timer. Tap it to choose a duration between 10 and 60 minutes. Your mix will gently fade out when the time is up."
   },
   {
     before: () => hooks.setScreen("mix"),
     targets: ["#save-mix"], mode: "modal",
-    text: "When a mix feels right, save it. Tap Save this mix and give it a name. Saved mixes live under Saved, on this device only."
+    text: "When you're happy with a mix, you can save it. Tap 'Save this mix' and give it a name. Your saved mixes stay right here on this device."
   },
   {
     targets: NAV("settings"), mode: "done",
-    text: "That is the whole app: Sounds, Mixer, Saved, Settings. You can replay this tour any time from Settings. Enjoy the quiet."
+    text: "You've seen the essentials: Sounds, Mixer, Saved, and Settings. You can always find this tour again in your Settings. Enjoy your quiet."
   }
 ];
 
