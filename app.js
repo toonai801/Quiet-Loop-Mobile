@@ -193,7 +193,7 @@ function renderPractice(){
     row.append(input,action("Reset",()=>{input.value=anchors[index];input.oninput()}));host.append(row);
   });
   const settings=document.createElement("div");settings.className="studio-actions";
-  for(const [key,name,min,max,step] of [["pace","Speaking pace",.5,2,.05],["repeats","Repetitions",1,20,1],["pause","Response pause (seconds)",0,120,1]]){
+  for(const [key,name,min,max,step] of [["repeats","Repetitions",1,20,1],["pause","Response pause (seconds)",0,120,1]]){
     const label=document.createElement("label"),input=document.createElement("input");
     label.textContent=name;input.type="number";Object.assign(input,{min,max,step,value:practice[key]});
     input.onchange=()=>{if(input.value!==""&&input.checkValidity())practice[key]=Number(input.value);input.value=practice[key];saveData()};

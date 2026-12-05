@@ -35,7 +35,7 @@ export class PracticePlayer{
       if(this.index>=n){this.running=false;this.source=null;this.index=0;this.remaining=0;return}
       const clip=this.clips[Math.floor(this.index/this.practice.repeats)];
       const source=this.ctx.createBufferSource();
-      source.buffer=clip;source.playbackRate.value=this.practice.pace??1;source.connect(this.destination);
+      source.buffer=clip;source.connect(this.destination);
       const at=this.ctx.currentTime+this.remaining;
       this.nextAt=at;this.remaining=0;this.source=source;
       source.onended=()=>{source.disconnect();if(!this.running)return;this.index++;this.remaining=this.practice.pause;next()};
