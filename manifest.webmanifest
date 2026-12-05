@@ -1,6 +1,6 @@
 {
-  "name": "QuietLoop Web",
-  "short_name": "QuietLoop",
+  "name": "Quiet Loop",
+  "short_name": "Quiet Loop",
   "description": "A private, on-device sound space.",
   "start_url": "./",
   "scope": "./",

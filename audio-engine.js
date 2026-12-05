@@ -158,9 +158,16 @@ export class QuietAudio {
     const ctx = this.context;
     const sampleRate = Math.min(ctx.sampleRate, 24000);
     const length = sampleRate * 7;
-    const buffer = ctx.createBuffer(2, length, sampleRate);
+    // Generate the full pass first, then build the looped buffer one second
+    // shorter: the final second of raw noise is crossfaded into the head, so
+    // the loop point lands on the natural continuation of the signal. Without
+    // this, the buffer wrapped from its last sample to an unrelated first
+    // sample — a step larger than any natural step in the smooth noise types,
+    // heard as a pop every 7 seconds.
+    const fade = sampleRate;
+    const buffer = ctx.createBuffer(2, length - fade, sampleRate);
     for (let ch = 0; ch < 2; ch++) {
-      const out = buffer.getChannelData(ch);
+      const raw = new Float32Array(length);
       let brown = 0, last = 0;
       let b0=0,b1=0,b2=0,b3=0,b4=0,b5=0,b6=0;
       for (let i=0;i<length;i++) {
@@ -183,7 +190,14 @@ export class QuietAudio {
           b0=0.98*b0+0.02*white;
           value=(white*0.6+b0*0.4)*0.82;
         }
-        out[i] = clamp(value, -0.9, 0.9);
+        raw[i] = clamp(value, -0.9, 0.9);
+      }
+      const out = buffer.getChannelData(ch);
+      for (let i=0;i<out.length;i++) {
+        if (i < fade) {
+          const t = i/fade;
+          out[i] = raw[length-fade+i]*Math.cos(t*Math.PI/2) + raw[i]*Math.sin(t*Math.PI/2);
+        } else out[i] = raw[i];
       }
     }
     return buffer;
@@ -247,13 +261,25 @@ export class QuietAudio {
       if(layer.sound.type==="pattern"){ layer.source.port.postMessage("pause"); continue; }
       if (layer.element) {
         layer.element.pause();
+      } else if (layer.voice) {
+        // Chant clips are one-shot sources that voice.pause() already stopped.
+        // Keep this chain intact: the practice player holds it as its
+        // destination, so rebuilding it here would leave the chant silent
+        // on the next play.
       } else {
-        for (const node of layer.toneNodes) { try { node.stop(); } catch {} }
-        if (layer.source && !layer.toneNodes.includes(layer.source)) { try { layer.source.stop(); } catch {} }
+        // Retire the live chain through a short fade instead of hard-stopping
+        // its sources at full gain, which clicked on every pause. The fresh
+        // chain is built immediately; the old one disconnects once silent.
+        const oldInput = layer.inputGain, oldNodes = layer.toneNodes, oldSource = layer.source;
+        oldInput.gain.cancelScheduledValues(now);
+        oldInput.gain.setTargetAtTime(0, now, 0.03);
+        for (const node of oldNodes) { try { node.stop(now + 0.25); } catch {} }
+        if (oldSource && !oldNodes.includes(oldSource)) { try { oldSource.stop(now + 0.25); } catch {} }
+        setTimeout(() => { try { oldInput.disconnect(); } catch {} }, 320);
         layer.source = null;
         layer.toneNodes = [];
-        layer.inputGain.disconnect();
         layer.inputGain = this.context.createGain();
+        layer.inputGain.gain.value = 1;
         layer.inputGain.connect(layer.fader);
         if (layer.sound.type === "tone" || layer.sound.type === "drone" || layer.sound.type === "binaural") this.createTone(layer);
         else this.createNoise(layer);

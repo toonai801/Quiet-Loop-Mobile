@@ -10,11 +10,12 @@
   <link rel="icon" href="./assets/quietloop-mark.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="./assets/quietloop-mark.svg">
   <link rel="stylesheet" href="./styles.css">
-  <title>QuietLoop Web</title>
+  <title>Quiet Loop</title>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
   <div class="app-shell">
-    <aside class="sidebar">
+    <aside class="sidebar" aria-label="Sidebar">
       <a class="brand" href="#" data-screen-link="listen" aria-label="QuietLoop home">
         <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
         <span><b>quietloop</b><small>your sound space</small></span>
@@ -31,12 +32,13 @@
       </div>
     </aside>
 
-    <main class="main-column">
+    <main class="main-column" id="main" tabindex="-1">
       <header class="topbar">
         <div class="mobile-brand"><span class="brand-mark small"><i></i><i></i><i></i></span><b>quietloop</b></div>
         <div class="topbar-note"><span class="privacy-dot"></span><span>Saved on this device</span></div>
         <button class="icon-button" id="slideshow-open" title="Open the QuietLoop image slideshow" aria-label="Open image slideshow">▧</button>
       </header>
+      <div class="update-banner" id="update-banner" role="status" hidden></div>
 
       <section class="screen active" id="screen-listen" inert><p class="kicker">Your workspace</p><h1 id="listen-title">QuietLoop Studio</h1><div class="rooms"><button class="card" data-to="Sound Machine"><span class="art sea"></span><span class="copy"><strong>Sounds</strong><small>Nature, instruments &amp; noise</small><em aria-hidden="true"></em></span></button><button class="card" data-to="Words &amp; Chanting"><span class="art words"><span>I am<br>I feel</span></span><span class="copy"><strong>Words &amp; Chanting</strong><small>Write, repeat &amp; practice</small><em aria-hidden="true"></em></span></button><button class="card" data-to="Beats Lab"><span class="art beat"><svg viewBox="0 0 150 72" fill="none" stroke-width="2.8"><path stroke="#79cbbd" d="M0 25 Q9 3 18 25 T36 25 T54 25 T72 25 T90 25 T108 25 T126 25 T144 25"/><path stroke="#b9a4db" d="M0 48 Q7 28 14 48 T28 48 T42 48 T56 48 T70 48 T84 48 T98 48 T112 48 T126 48 T140 48 T154 48"/></svg></span><span class="copy"><strong>Beats Lab</strong><small>Explore presets &amp; create beats</small><em aria-hidden="true"></em></span></button></div><h2>Your library</h2><nav><button data-to="Saved">Saved work</button><button data-to="Mix">Mixer</button><button data-to="Scenes">Browse scenes</button></nav></section><section class="screen" id="screen-scenes"><h1>Browse scenes</h1><div class="mood-grid" id="mood-grid"></div></section><section class="screen" id="screen-chant"><h1>Words &amp; Chanting</h1><div id="chant-editor"></div></section><section class="screen" id="screen-mix" aria-labelledby="mix-title">
         <div class="page-heading">
@@ -47,7 +49,7 @@
           <div class="mix-stage">
             <button class="mix-art-wrap" id="screen-saver-trigger" type="button" aria-label="Open full-screen images"><img id="mix-art" src="assets/art/art_moonlit_lake.webp" alt=""><div class="mix-art-shade"></div><div class="mix-art-label"><span class="live-pill"><i></i> LIVE MIX</span><strong id="mix-art-title">A quiet place</strong><span id="mix-art-caption">Add sounds to begin.</span></div></button>
             <div class="stage-controls">
-              <button class="round-control" id="stage-play" aria-label="Play or pause">▶</button>
+              <button class="round-control" id="stage-play" aria-label="Play" aria-pressed="false">▶</button>
               <div class="stage-volume"><span>MASTER</span><input id="master-volume" aria-label="Master volume" type="range" min="0" max="1" step=".01" value=".76"><b id="master-value">76%</b></div>
               <button class="round-control subtle" id="stage-timer" aria-label="Set sleep timer">◷</button>
             </div>
@@ -77,9 +79,9 @@
           <div><p class="eyebrow">Yours to return to</p><h1 id="saved-title">Saved</h1><p class="subhead">Favorites, recent sounds, and mixes saved on this device.</p></div>
         </div>
         <div class="saved-tabs" role="tablist" aria-label="Saved items">
-          <button class="saved-tab active" data-saved-tab="mixes">My mixes <span id="saved-mix-count">0</span></button>
-          <button class="saved-tab" data-saved-tab="favorites">Favorites <span id="saved-fav-count">0</span></button>
-          <button class="saved-tab" data-saved-tab="recents">Recently played</button>
+          <button class="saved-tab active" data-saved-tab="mixes" role="tab" aria-selected="true">My mixes <span id="saved-mix-count">0</span></button>
+          <button class="saved-tab" data-saved-tab="favorites" role="tab" aria-selected="false">Favorites <span id="saved-fav-count">0</span></button>
+          <button class="saved-tab" data-saved-tab="recents" role="tab" aria-selected="false">Recently played</button>
         </div>
         <div id="saved-content" class="saved-content"></div>
       </section>
@@ -90,9 +92,8 @@
         </div>
         <div class="settings-grid">
           <article class="settings-card offline-card">
-            <div class="setting-icon">⇩</div><div class="setting-copy"><h2>Listen offline</h2><p id="offline-status">The app shell is ready. Cache the sound library and 50 images for offline listening.</p></div>
+            <div class="setting-icon">⇩</div><div class="setting-copy"><h2>Listen offline</h2><p id="offline-status">The sound library saves to this device in the background after the app loads. Sounds play online until they are saved.</p></div>
             <div class="offline-progress"><span id="offline-progress-bar"></span></div>
-            <div class="offline-actions"><button class="primary-button" id="cache-offline">Cache media for offline</button><span id="offline-progress-label">Ready</span></div>
           </article>
           <article class="settings-card">
             <div class="setting-icon">◷</div><div class="setting-copy"><h2>Sleep timer</h2><p>Fade playback down when your timer ends. Audio may pause if your browser suspends the app in the background.</p></div>
@@ -105,6 +106,22 @@
           <article class="settings-card">
             <div class="setting-icon">▧</div><div class="setting-copy"><h2>Full-screen images</h2><p>Open the QuietLoop slideshow. Leaving it never stops the audio mix.</p></div>
             <button class="outline-button" id="settings-slideshow">View slideshow</button>
+          </article>
+          <article class="settings-card">
+            <div class="setting-icon">✦</div><div class="setting-copy"><h2>Take the tour</h2><p>A guided walk through the real app: picking sounds, mixing layers, beats and patterns, chanting, the sleep timer, and saving mixes. You tap the buttons as you go.</p></div>
+            <button class="outline-button" id="settings-tour">Start the tour</button>
+          </article>
+          <article class="settings-card">
+            <div class="setting-icon">⚠</div><div class="setting-copy"><h2>Hearing safety</h2><p>Headphones and steady tones can hurt your hearing at high volume. Read the short safety note any time.</p></div>
+            <button class="outline-button" id="settings-safety">Read the safety note</button>
+          </article>
+          <article class="settings-card" id="license-card" hidden>
+            <div class="setting-icon">✓</div><div class="setting-copy"><h2>License</h2><p id="license-status">Not activated on this device.</p></div>
+            <button class="outline-button" id="license-remove">Remove license from this device</button>
+          </article>
+          <article class="settings-card">
+            <div class="setting-icon">↻</div><div class="setting-copy"><h2>Updates</h2><p id="update-status">Quiet Loop checks for a newer version when you are online. Your sounds, mixes, settings, and license stay on this device.</p></div>
+            <button class="outline-button" id="settings-update-check">Check for updates</button>
           </article>
           <article class="settings-card">
             <div class="setting-icon">ⓘ</div><div class="setting-copy"><h2>About the sounds</h2><p>See the recording credits and licenses for the bundled library.</p></div>
@@ -126,6 +143,7 @@
 
   <div id="overlay-root"></div>
   <div class="toast-region" id="toast-region" aria-live="polite"></div>
+  <div class="visually-hidden" id="playback-status" role="status" aria-live="polite"></div>
   <script type="module" src="./app.js"></script>
 </body>
 </html>

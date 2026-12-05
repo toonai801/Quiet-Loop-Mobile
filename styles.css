@@ -1,7 +1,7 @@
 :root {
   color-scheme: dark;
   --bg:#11191a; --panel:#1a2424; --panel-hi:#202c2b; --panel-low:#151f20;
-  --line:rgba(228,234,219,.1); --text:#f0f0e8; --muted:#a5b0a8; --faint:#76837c;
+  --line:rgba(228,234,219,.1); --text:#f0f0e8; --muted:#a5b0a8; --faint:#86938b;
   --sage:#a8c8b1; --sage-strong:#c1ddc8; --sand:#d8bd8b; --sand-soft:#efdfc2;
   --danger:#dd9a8c; --shadow:0 22px 50px rgba(0,0,0,.23); --radius:20px;
   font-family:'DM Sans',system-ui,sans-serif;
@@ -11,8 +11,12 @@ html,body{width:100%;height:100%;margin:0;background:var(--bg);color:var(--text)
 body{min-width:320px}
 button,input{font:inherit}
 button{color:inherit}
-button:focus-visible,input:focus-visible{outline:2px solid var(--sand);outline-offset:3px}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--sand);outline-offset:3px}
+#main:focus{outline:none}
 button{border:0;cursor:pointer}
+.visually-hidden{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip-link{position:fixed;top:10px;left:10px;z-index:100;background:var(--sand);color:#17201e;padding:10px 16px;border-radius:10px;font-size:12px;font-weight:700;text-decoration:none;transform:translateY(-300%)}
+.skip-link:focus-visible{transform:none;outline:2px solid var(--text);outline-offset:2px}
 .app-shell{display:grid;grid-template-columns:228px minmax(0,1fr);height:100dvh;max-width:1700px;margin:0 auto;background:radial-gradient(ellipse at 75% -15%,rgba(102,145,124,.1),transparent 42%),var(--bg)}
 .sidebar{display:flex;flex-direction:column;padding:25px 17px 18px;border-right:1px solid var(--line);background:rgba(10,16,17,.23);min-height:0}
 .brand{height:62px;display:flex;gap:11px;align-items:center;padding:0 13px;color:var(--text);text-decoration:none}
@@ -137,6 +141,8 @@ input[type=range]{accent-color:var(--sage);height:4px;width:100%;cursor:pointer}
 .category-chip:hover{color:var(--text)}.category-chip.active{color:#15201c;background:var(--sage);font-weight:700}
 .soundboard-meta{display:flex;justify-content:space-between;gap:12px;margin:0 1px 10px;color:var(--faint);font-size:9px}
 .sound-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding-bottom:8px}
+.sound-card-wrap{position:relative;min-width:0}
+.sound-card-wrap>.sound-card{width:100%}
 .sound-card{position:relative;min-width:0;height:152px;border-radius:14px;overflow:hidden;text-align:left;background:var(--panel);border:1px solid rgba(255,255,255,.055);transition:transform .18s,border .18s,background .18s}
 .sound-card:hover{transform:translateY(-2px);border-color:rgba(168,200,177,.32)}
 .sound-card.active{background:#23322e;border-color:rgba(168,200,177,.55);box-shadow:0 0 0 1px rgba(168,200,177,.08)}
@@ -472,3 +478,34 @@ input[type=range]{accent-color:var(--sage);height:4px;width:100%;cursor:pointer}
 #screen-listen .card{color:#f4f0dd;text-align:left}#screen-listen nav button{border:1px solid #657972;border-radius:999px;padding:.65rem 1rem;color:#f4f0dd}.stage-volume{flex-wrap:wrap}.stage-volume .percent-edit{width:100%;justify-content:center}.stage-controls{height:auto}
 
 #screen-listen .copy em{width:.45rem;height:.45rem;border-top:1.5px solid currentColor;border-right:1.5px solid currentColor;transform:rotate(45deg)}
+
+/* Guided tour: fixed dim panels leave a spotlight hole around one real
+   control, with the caption beside it. z-index 15 sits below the modal
+   layer (20), so the safety note, timer, and save dialogs open above it. */
+#tour-root{position:fixed;inset:0;z-index:15;pointer-events:none}
+#tour-root[hidden]{display:none}
+.tour-dim{position:fixed;background:rgba(4,9,9,.72);pointer-events:auto;transition:top .25s ease,left .25s ease,width .25s ease,height .25s ease}
+.tour-ring{position:fixed;border:2px solid var(--sand);border-radius:12px;pointer-events:none;box-shadow:0 0 0 3px rgba(217,189,131,.25);transition:top .25s ease,left .25s ease,width .25s ease,height .25s ease}
+.tour-caption{position:fixed;pointer-events:auto;background:#16211f;border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:0 18px 50px rgba(0,0,0,.5);color:#f4f0dd}
+.tour-caption:focus-visible{outline:3px solid #ebc678;outline-offset:3px}
+.tour-progress{font-size:9px;letter-spacing:1.2px;text-transform:uppercase;color:var(--sand);margin:0 0 8px}
+.tour-text{font-size:14px;line-height:1.55;margin:0}
+.tour-hint{font-size:11px;color:var(--faint);margin:8px 0 0}
+.tour-hint:empty{display:none}
+.tour-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}
+#tour-root.tour-paused{visibility:hidden}
+#tour-root.tour-no-motion .tour-dim,#tour-root.tour-no-motion .tour-ring{transition:none}
+@media (prefers-reduced-motion:reduce){.tour-dim,.tour-ring{transition:none}}
+
+/* Phase 2: license gate (skeleton; only rendered when the flag is on) */
+.license-gate{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(10,15,15,.78)}
+.license-card{width:min(420px,100%);max-height:min(85dvh,720px);overflow:auto;border:1px solid rgba(255,255,255,.13);border-radius:19px;background:#1b2524;box-shadow:0 28px 80px rgba(0,0,0,.4);padding:21px}
+.license-card h2{margin:0 0 10px;font-size:17px}
+.license-card .field-label{font-size:9px;color:var(--faint);display:block;margin:15px 0 5px}
+.license-card input[type=text]{height:40px;width:100%;border-radius:10px;background:#111919;border:1px solid var(--line);color:var(--text);padding:0 11px;font-size:11px}
+.license-error{color:var(--danger);font-size:11px;margin:10px 0 0}
+
+/* Phase 2: update notice banner */
+.update-banner{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 18px 0;padding:11px 14px;border:1px solid rgba(216,189,139,.45);border-radius:13px;background:rgba(216,189,139,.12);color:var(--sand-soft);font-size:11px}
+.update-banner[hidden]{display:none}
+.update-banner>span{flex:1;min-width:180px}
