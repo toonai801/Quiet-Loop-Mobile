@@ -10,6 +10,7 @@
   <link rel="icon" href="./assets/quietloop-mark.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="./assets/quietloop-mark.svg">
   <link rel="stylesheet" href="./styles.css">
+<script>try{var t=localStorage.getItem('ql-theme');if(t&&t!=='garden')document.documentElement.dataset.theme=t;}catch(e){}</script>
   <title>Quiet Loop</title>
 </head>
 <body>
@@ -91,6 +92,39 @@
           <div><p class="eyebrow">This device only</p><h1 id="settings-title">Settings</h1><p class="subhead">Keep your quiet space the way you like it.</p></div>
         </div>
         <div class="settings-grid">
+          <article class="settings-card">
+  <div class="setting-icon">🎨</div>
+  <div class="setting-copy">
+    <h2>Colors</h2>
+    <p>Pick the colors for your whole space. The pick takes hold right away and stays on this device.</p>
+  </div>
+  <div class="theme-row">
+    <button class="theme-pick" data-set-theme="garden" aria-pressed="false">
+      <span class="dot" style="background-color:#11191a"></span>
+      <span class="dot" style="background-color:#4c7559"></span>
+      <span class="dot" style="background-color:#a8c8b1"></span>
+      Garden
+    </button>
+    <button class="theme-pick" data-set-theme="galaxy" aria-pressed="false">
+      <span class="dot" style="background-color:#0d1026"></span>
+      <span class="dot" style="background-color:#5a4bc4"></span>
+      <span class="dot" style="background-color:#e58bb1"></span>
+      Galaxy
+    </button>
+    <button class="theme-pick" data-set-theme="ember" aria-pressed="false">
+      <span class="dot" style="background-color:#180f0a"></span>
+      <span class="dot" style="background-color:#9e4f13"></span>
+      <span class="dot" style="background-color:#f2b04a"></span>
+      Ember
+    </button>
+    <button class="theme-pick" data-set-theme="ocean" aria-pressed="false">
+      <span class="dot" style="background-color:#081820"></span>
+      <span class="dot" style="background-color:#14607c"></span>
+      <span class="dot" style="background-color:#57c7d4"></span>
+      Ocean
+    </button>
+  </div>
+</article>
           <article class="settings-card offline-card">
             <div class="setting-icon">⇩</div><div class="setting-copy"><h2>Listen offline</h2><p id="offline-status">The sound library saves to this device in the background after the app loads. Sounds play online until they are saved.</p></div>
             <div class="offline-progress"><span id="offline-progress-bar"></span></div>
@@ -145,5 +179,6 @@
   <div class="toast-region" id="toast-region" aria-live="polite"></div>
   <div class="visually-hidden" id="playback-status" role="status" aria-live="polite"></div>
   <script type="module" src="./app.js"></script>
+<script>document.querySelectorAll('[data-set-theme]').forEach(function(b){var v=b.dataset.setTheme;b.setAttribute('aria-pressed',String((document.documentElement.dataset.theme||'garden')===v));b.addEventListener('click',function(){if(v==='garden')delete document.documentElement.dataset.theme;else document.documentElement.dataset.theme=v;try{localStorage.setItem('ql-theme',v)}catch(e){}document.querySelectorAll('[data-set-theme]').forEach(function(x){x.setAttribute('aria-pressed',String(x.dataset.setTheme===v))});});});</script>
 </body>
 </html>
