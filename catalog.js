@@ -85,7 +85,7 @@ export const sounds = [
 ].map((item) => ({
   ...item,
   audio: item.file ? audio(item.file) : null,
-  artwork: item.type==="pattern" ? "assets/art/pattern_"+item.mode+".svg" : art(item.art || "moonlit_lake")
+  artwork: item.type==="pattern" && item.mode!=="tone" ? "assets/art/pattern_"+item.mode+".svg" : art(item.art || "moonlit_lake")
 }));
 
 export const moods = [
