@@ -125,44 +125,64 @@
     </button>
   </div>
 </article>
-          <article class="settings-card offline-card">
-            <div class="setting-icon">⇩</div><div class="setting-copy"><h2>Listen offline</h2><p id="offline-status">The sound library saves to this device in the background after the app loads. Sounds play online until they are saved.</p></div>
-            <div class="offline-progress"><span id="offline-progress-bar"></span></div>
-          </article>
           <article class="settings-card">
             <div class="setting-icon">◷</div><div class="setting-copy"><h2>Sleep timer</h2><p>Fade playback down when your timer ends. Audio may pause if your browser suspends the app in the background.</p></div>
             <button class="outline-button" id="settings-timer">Choose timer</button>
-          </article>
-          <article class="settings-card">
-            <div class="setting-icon">◉</div><div class="setting-copy"><h2>On-device privacy</h2><p>Your favorites, recent sounds, saved mixes, and preferences are stored in this browser. QuietLoop has no account or tracking.</p></div>
-            <span class="local-only">LOCAL ONLY</span>
           </article>
           <article class="settings-card">
             <div class="setting-icon">▧</div><div class="setting-copy"><h2>Full-screen images</h2><p>Open the QuietLoop slideshow. Leaving it never stops the audio mix.</p></div>
             <button class="outline-button" id="settings-slideshow">View slideshow</button>
           </article>
           <article class="settings-card">
-            <div class="setting-icon">✦</div><div class="setting-copy"><h2>Take the tour</h2><p>A guided walk through the real app: picking sounds, mixing layers, beats and patterns, chanting, the sleep timer, and saving mixes. You tap the buttons as you go.</p></div>
-            <button class="outline-button" id="settings-tour">Start the tour</button>
-          </article>
-          <article class="settings-card">
-            <div class="setting-icon">⚠</div><div class="setting-copy"><h2>Hearing safety</h2><p>Headphones and steady tones can hurt your hearing at high volume. Read the short safety note any time.</p></div>
-            <button class="outline-button" id="settings-safety">Read the safety note</button>
-          </article>
-          <article class="settings-card" id="license-card" hidden>
-            <div class="setting-icon">✓</div><div class="setting-copy"><h2>License</h2><p id="license-status">Not activated on this device.</p></div>
-            <button class="outline-button" id="license-remove">Remove license from this device</button>
-          </article>
-          <article class="settings-card">
             <div class="setting-icon">↻</div><div class="setting-copy"><h2>Updates</h2><p id="update-status">Quiet Loop checks for a newer version when you are online. Your sounds, mixes, settings, and license stay on this device.</p></div>
             <button class="outline-button" id="settings-update-check">Check for updates</button>
           </article>
-          <article class="settings-card">
-            <div class="setting-icon">ⓘ</div><div class="setting-copy"><h2>About the sounds</h2><p>See the recording credits and licenses for the bundled library.</p></div>
-            <button class="outline-button" id="open-credits">Credits</button>
+                  <article class="settings-card">
+            <div class="setting-icon">≡</div>
+            <div class="setting-copy">
+              <h2>Advanced</h2>
+              <p>Offline library, privacy, the tour, hearing safety, license, and sound credits.</p>
+            </div>
+            <button class="outline-button" data-screen-link="settings-advanced">Open advanced</button>
           </article>
         </div>
         <p class="browser-note">Playback starts after a tap. Background audio and screen-lock behavior depend on your browser and device.</p>
+      </section>
+      <section class="screen" id="screen-settings-advanced" aria-labelledby="settings-advanced-title">
+        <div class="page-heading">
+          <div>
+            <p class="eyebrow">This device only</p>
+            <h1 id="settings-advanced-title">Advanced</h1>
+            <p class="subhead">The rest of your settings, one tap away.</p>
+          </div>
+        </div>
+        <button class="outline-button" data-screen-link="settings">Back to Settings</button>
+        <div class="settings-grid">
+          <article class="settings-card offline-card">
+                      <div class="setting-icon">⇩</div><div class="setting-copy"><h2>Listen offline</h2><p id="offline-status">The sound library saves to this device in the background after the app loads. Sounds play online until they are saved.</p></div>
+                      <div class="offline-progress"><span id="offline-progress-bar"></span></div>
+                    </article>
+          <article class="settings-card">
+                      <div class="setting-icon">◉</div><div class="setting-copy"><h2>On-device privacy</h2><p>Your favorites, recent sounds, saved mixes, and preferences are stored in this browser. QuietLoop has no account or tracking.</p></div>
+                      <span class="local-only">LOCAL ONLY</span>
+                    </article>
+          <article class="settings-card">
+                      <div class="setting-icon">✦</div><div class="setting-copy"><h2>Take the tour</h2><p>A guided walk through the real app: picking sounds, mixing layers, beats and patterns, chanting, the sleep timer, and saving mixes. You tap the buttons as you go.</p></div>
+                      <button class="outline-button" id="settings-tour">Start the tour</button>
+                    </article>
+          <article class="settings-card">
+                      <div class="setting-icon">⚠</div><div class="setting-copy"><h2>Hearing safety</h2><p>Headphones and steady tones can hurt your hearing at high volume. Read the short safety note any time.</p></div>
+                      <button class="outline-button" id="settings-safety">Read the safety note</button>
+                    </article>
+          <article class="settings-card" id="license-card" hidden>
+                      <div class="setting-icon">✓</div><div class="setting-copy"><h2>License</h2><p id="license-status">Not activated on this device.</p></div>
+                      <button class="outline-button" id="license-remove">Remove license from this device</button>
+                    </article>
+          <article class="settings-card">
+                      <div class="setting-icon">ⓘ</div><div class="setting-copy"><h2>About the sounds</h2><p>See the recording credits and licenses for the bundled library.</p></div>
+                      <button class="outline-button" id="open-credits">Credits</button>
+                    </article>
+        </div>
       </section>
 
       <nav class="mobile-nav" aria-label="Main navigation">
