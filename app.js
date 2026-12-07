@@ -3,6 +3,15 @@ import {QuietAudio} from "./audio-engine.js";
 import {LICENSE_GATE_ENABLED,mountLicenseGate,licenseStatusText,clearLicense} from "./license.js";
 import {APP_VERSION,checkForUpdates} from "./updates.js";
 import {initTour,maybeStartTour,startTour} from "./tour.js";
+// Settings -> Colors theme picker. Lives in this file, not inline in the
+// page: the page CSP (script-src 'self') blocks inline scripts, which is
+// why the picker buttons were dead. Restore the saved theme, then wire
+// the buttons.
+try{const savedTheme=localStorage.getItem("ql-theme");if(savedTheme&&savedTheme!=="garden")document.documentElement.dataset.theme=savedTheme;}catch{}
+const themeButtons=Array.from(document.querySelectorAll("[data-set-theme]"));
+const syncThemeButtons=()=>{const current=document.documentElement.dataset.theme||"garden";themeButtons.forEach((b)=>b.setAttribute("aria-pressed",String(b.dataset.setTheme===current)));};
+themeButtons.forEach((b)=>b.addEventListener("click",()=>{const v=b.dataset.setTheme;if(v==="garden")delete document.documentElement.dataset.theme;else document.documentElement.dataset.theme=v;try{localStorage.setItem("ql-theme",v);}catch{}syncThemeButtons();}));
+syncThemeButtons();
 const STORAGE_KEY="quietloop-web-device-v1";
 const defaultData={favorites:[],recents:[],mixes:[],volumes:{},pans:{},beats:{},carriers:{},masterVolume:.76};
 let persisted={};try{persisted=JSON.parse(localStorage.getItem(STORAGE_KEY)||"{}")||{};}catch{}

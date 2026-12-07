@@ -10,7 +10,6 @@
   <link rel="icon" href="./assets/quietloop-mark.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="./assets/quietloop-mark.svg">
   <link rel="stylesheet" href="./styles.css">
-<script>try{var t=localStorage.getItem('ql-theme');if(t&&t!=='garden')document.documentElement.dataset.theme=t;}catch(e){}</script>
   <title>Quiet Loop</title>
 </head>
 <body>
@@ -199,6 +198,5 @@
   <div class="toast-region" id="toast-region" aria-live="polite"></div>
   <div class="visually-hidden" id="playback-status" role="status" aria-live="polite"></div>
   <script type="module" src="./app.js"></script>
-<script>document.querySelectorAll('[data-set-theme]').forEach(function(b){var v=b.dataset.setTheme;b.setAttribute('aria-pressed',String((document.documentElement.dataset.theme||'garden')===v));b.addEventListener('click',function(){if(v==='garden')delete document.documentElement.dataset.theme;else document.documentElement.dataset.theme=v;try{localStorage.setItem('ql-theme',v)}catch(e){}document.querySelectorAll('[data-set-theme]').forEach(function(x){x.setAttribute('aria-pressed',String(x.dataset.setTheme===v))});});});</script>
 </body>
 </html>
