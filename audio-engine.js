@@ -64,14 +64,14 @@ export class QuietAudio {
       layer.source.port.postMessage({speed:layer.speed,depth:layer.depth,base:layer.carrier,rate:layer.difference});
       layer.source.connect(inputGain);
     } else if (sound.audio) {
-      // Recorded sounds are decoded and looped as buffers, on the same
-      // clock as every other layer. They used to ride an <audio> element;
-      // inside the phone app that element plays on its own clock and
-      // crackles at random all through the sound (Scott, 2026-12-07).
-      const response = await fetch(sound.audio);
-      const decoded = await ctx.decodeAudioData(await response.arrayBuffer());
-      layer.buffer = this.makeLoopBuffer(decoded);
-      this.createBufferSource(layer);
+      const element = new Audio(sound.audio);
+      element.preload = "auto";
+      element.loop = true;
+      element.playsInline = true;
+      element.crossOrigin = "anonymous";
+      layer.element = element;
+      layer.source = ctx.createMediaElementSource(element);
+      layer.source.connect(inputGain);
     } else if (sound.type === "tone" || sound.type === "drone" || sound.type === "binaural") {
       this.createTone(layer);
     } else {
@@ -152,36 +152,6 @@ export class QuietAudio {
     next.connect(layer.inputGain);
     layer.source = source;
     layer.noiseType = type;
-  }
-
-  makeLoopBuffer(decoded) {
-    // Same trick as the noise loops: the last second of the recording is
-    // folded into the first second, so the loop point lands on the natural
-    // continuation of the sound instead of a hard jump back to the start.
-    const ctx = this.context;
-    const fade = Math.min(decoded.sampleRate, Math.floor(decoded.length / 4));
-    if (fade <= 0) return decoded;
-    const length = decoded.length - fade;
-    const buffer = ctx.createBuffer(decoded.numberOfChannels, length, decoded.sampleRate);
-    for (let ch = 0; ch < decoded.numberOfChannels; ch++) {
-      const raw = decoded.getChannelData(ch);
-      const out = buffer.getChannelData(ch);
-      for (let i = 0; i < length; i++) {
-        if (i < fade) {
-          const t = i / fade;
-          out[i] = raw[decoded.length - fade + i] * Math.cos(t * Math.PI / 2) + raw[i] * Math.sin(t * Math.PI / 2);
-        } else out[i] = raw[i];
-      }
-    }
-    return buffer;
-  }
-
-  createBufferSource(layer) {
-    const source = this.context.createBufferSource();
-    source.buffer = layer.buffer;
-    source.loop = true;
-    source.connect(layer.inputGain);
-    layer.source = source;
   }
 
   makeNoiseBuffer(type) {
@@ -311,8 +281,7 @@ export class QuietAudio {
         layer.inputGain = this.context.createGain();
         layer.inputGain.gain.value = 1;
         layer.inputGain.connect(layer.fader);
-        if (layer.sound.audio) this.createBufferSource(layer);
-        else if (layer.sound.type === "tone" || layer.sound.type === "drone" || layer.sound.type === "binaural") this.createTone(layer);
+        if (layer.sound.type === "tone" || layer.sound.type === "drone" || layer.sound.type === "binaural") this.createTone(layer);
         else this.createNoise(layer);
       }
     }
