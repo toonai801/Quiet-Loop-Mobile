@@ -69,7 +69,13 @@ export class QuietAudio {
       // inside the phone app that element plays on its own clock and
       // crackles at random all through the sound (Scott, 2026-12-07).
       const response = await fetch(sound.audio);
-      const decoded = await ctx.decodeAudioData(await response.arrayBuffer());
+      const bytes = await response.arrayBuffer();
+      // Decode at the capped rate the noise loops already use
+      // (makeNoiseBuffer caps at 24000). A full-rate decode of a long
+      // recording parks hundreds of MB of samples in the WebView, and
+      // the starved audio thread pops at random mid-play (Scott, 2026-12-14).
+      const decodeCtx = new OfflineAudioContext(2, 1, Math.min(ctx.sampleRate, 24000));
+      const decoded = await decodeCtx.decodeAudioData(bytes);
       layer.buffer = this.makeLoopBuffer(decoded);
       this.createBufferSource(layer);
     } else if (sound.type === "tone" || sound.type === "drone" || sound.type === "binaural") {
