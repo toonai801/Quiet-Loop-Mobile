@@ -48,21 +48,11 @@ export class QuietAudio {
     panner.connect(this.master);
     const layer = {sound, volume:clamp(volume), pan:sound.type === "binaural" ? 0 : clamp(pan,-1,1), inputGain, fader, panner, element:null, source:null, filter:null, toneNodes:[], ...(sound.type === "binaural" ? {toneBase:clamp(frequencySettings.toneBase ?? 174,100,960),beatHz:clamp(frequencySettings.beatHz ?? 2,.5,40)} : {})};
     if(sound.type==="chant"){layer.practice=structuredClone(frequencySettings.practice||initialPractice());layer.voice=new PracticePlayer(ctx,inputGain,layer.practice,await preparePractice(ctx,layer.practice));} else if (sound.type === "pattern") {
-      this.patternModule ??= ctx.audioWorklet.addModule("./pattern-voice.js").catch(error => {
-        this.patternModule = null;
-        throw error;
-      });
-      await this.patternModule;
-      if (this.layers.has(sound.id)) return this.layers.get(sound.id);
-      layer.source = new AudioWorkletNode(ctx,"quiet-pattern",{
-        numberOfInputs:0, numberOfOutputs:1, outputChannelCount:[2], processorOptions:sound
-      });
       layer.carrier = clamp(frequencySettings.carrier ?? sound.base,40,1000);
       layer.difference = clamp(frequencySettings.difference ?? sound.rate,.5,50);
       layer.speed = clamp(frequencySettings.speed ?? 1,.25,2);
       layer.depth = clamp(frequencySettings.depth ?? 1);
-      layer.source.port.postMessage({speed:layer.speed,depth:layer.depth,base:layer.carrier,rate:layer.difference});
-      layer.source.connect(inputGain);
+      this.createPattern(layer);
     } else if (sound.audio) {
       // Recorded sounds are decoded and looped as buffers, on the same
       // clock as every other layer. They used to ride an <audio> element;
@@ -120,6 +110,104 @@ export class QuietAudio {
       lowGain.gain.value = 0.09;
       low.connect(lowGain).connect(layer.inputGain);
       layer.toneNodes.push(low);
+    }
+  }
+
+  createPattern(layer) {
+    const ctx = this.context;
+    if (layer.pattern) for (const t of layer.pattern.timers) clearInterval(t);
+    const sound = layer.sound, mode = sound.mode;
+    const base = layer.carrier ?? sound.base;
+    const rate = layer.difference ?? sound.rate;
+    const speed = layer.speed ?? 1, depth = layer.depth ?? 1;
+    const merger = ctx.createChannelMerger(2);
+    const out = ctx.createGain(); out.gain.value = 0;
+    const left = ctx.createOscillator(); left.type = "sine"; left.frequency.value = base;
+    const right = ctx.createOscillator(); right.type = "sine";
+    const leftGain = ctx.createGain(); leftGain.gain.value = 0.24;
+    const rightGain = ctx.createGain(); rightGain.gain.value = 0.24;
+    right.frequency.value = base + ((mode === "pair" || mode === "layer") ? rate : 0);
+    left.connect(leftGain); leftGain.connect(merger, 0, 0);
+    right.connect(rightGain); rightGain.connect(merger, 0, 1);
+    const nodes = [left, right];
+    const P = {left, right, leftGain, rightGain, out, timers: []};
+    let head = merger;
+    const lfo = (freq) => { const o = ctx.createOscillator(); o.type = "sine"; o.frequency.value = freq; nodes.push(o); return o; };
+    const wire = (osc, scale, param) => { const g = ctx.createGain(); g.gain.value = scale; osc.connect(g); g.connect(param); return g; };
+    if (mode === "pulse") {
+      const pg = ctx.createGain(); pg.gain.value = 1 - depth * 0.45;
+      merger.connect(pg); head = pg; P.pulseGain = pg;
+      const o = lfo(rate * speed);
+      P.pulseLfo = {osc: o, gain: wire(o, -depth * 0.45, pg.gain)};
+    } else if (mode === "pan") {
+      leftGain.gain.value = 0.24 * 0.65; rightGain.gain.value = 0.24 * 0.65;
+      const o = lfo(rate * speed);
+      P.panLfo = {osc: o, gainL: wire(o, -0.24 * 0.35 * depth, leftGain.gain), gainR: wire(o, 0.24 * 0.35 * depth, rightGain.gain)};
+    } else if (mode === "layer") {
+      const acc = ctx.createOscillator(); acc.type = "sine"; acc.frequency.value = base * 2; nodes.push(acc);
+      const ag = ctx.createGain(); ag.gain.value = depth * 0.035;
+      const pan = ctx.createStereoPanner ? ctx.createStereoPanner() : ctx.createGain();
+      acc.connect(ag);
+      if (pan.pan) { ag.connect(pan); pan.connect(out); } else ag.connect(out);
+      P.accent = acc; P.accentGain = ag;
+      const eo = lfo(speed);
+      P.accentEnv = {osc: eo, gain: wire(eo, -depth * 0.035, ag.gain)};
+      if (pan.pan) { const po = lfo(0.25 * speed); P.accentPan = {osc: po, gain: wire(po, depth, pan.pan)}; }
+    } else if (mode === "drift") {
+      const end = sound.end ?? 2;
+      right.frequency.value = base + (rate + end) / 2;
+      const o = lfo(speed / 120);
+      P.driftLfo = {osc: o, gain: wire(o, (rate - end) / 2, right.frequency)};
+    } else if (mode === "sequence") {
+      const pitches = [396, 417, 528, 639, 741, 852, 963];
+      P.seqPos = 0; P.seqStep = 0; P.seqLast = ctx.currentTime;
+      const timer = setInterval(() => {
+        const now = ctx.currentTime;
+        P.seqPos += (now - P.seqLast) * (layer.speed ?? 1) / 30;
+        P.seqLast = now;
+        const step = Math.floor(P.seqPos) % 7;
+        if (step !== P.seqStep) {
+          P.seqStep = step;
+          const hz = pitches[step];
+          left.frequency.setTargetAtTime(hz, now, 0.3);
+          right.frequency.setTargetAtTime(hz, now, 0.3);
+        }
+      }, 250);
+      P.timers.push(timer);
+    }
+    head.connect(out); out.connect(layer.inputGain);
+    layer.toneNodes = nodes;
+    layer.pattern = P;
+  }
+
+  updatePattern(layer) {
+    if (!layer.pattern || !this.context) return;
+    const P = layer.pattern, now = this.context.currentTime;
+    const sound = layer.sound, mode = sound.mode;
+    const base = layer.carrier ?? sound.base, rate = layer.difference ?? sound.rate;
+    const speed = layer.speed ?? 1, depth = layer.depth ?? 1;
+    if (mode === "pair") {
+      P.left.frequency.setTargetAtTime(base, now, 0.04);
+      P.right.frequency.setTargetAtTime(base + rate, now, 0.04);
+    } else if (mode === "layer") {
+      P.left.frequency.setTargetAtTime(base, now, 0.04);
+      P.right.frequency.setTargetAtTime(base + rate, now, 0.04);
+      P.accent.frequency.setTargetAtTime(base * 2, now, 0.04);
+      P.accentGain.gain.setTargetAtTime(depth * 0.035, now, 0.04);
+      if (P.accentEnv) P.accentEnv.gain.gain.setTargetAtTime(-depth * 0.035, now, 0.04);
+    } else if (mode === "pulse") {
+      P.pulseLfo.osc.frequency.setTargetAtTime(rate * speed, now, 0.04);
+      P.pulseLfo.gain.gain.setTargetAtTime(-depth * 0.45, now, 0.04);
+      P.pulseGain.gain.setTargetAtTime(1 - depth * 0.45, now, 0.04);
+    } else if (mode === "pan") {
+      P.panLfo.osc.frequency.setTargetAtTime(rate * speed, now, 0.04);
+      P.panLfo.gainL.gain.setTargetAtTime(-0.24 * 0.35 * depth, now, 0.04);
+      P.panLfo.gainR.gain.setTargetAtTime(0.24 * 0.35 * depth, now, 0.04);
+    } else if (mode === "drift") {
+      const end = sound.end ?? 2;
+      P.right.frequency.setTargetAtTime(base + (rate + end) / 2, now, 0.04);
+      P.driftLfo.gain.gain.setTargetAtTime((rate - end) / 2, now, 0.04);
+      P.driftLfo.osc.frequency.setTargetAtTime(speed / 120, now, 0.04);
     }
   }
 
@@ -258,12 +346,16 @@ export class QuietAudio {
 
   async startLayer(layer) {
     if(layer.voice){layer.voice.play();return}
-    if(layer.sound.type==="pattern"){ layer.source.port.postMessage("play"); return; }
     if (layer.element) {
       await layer.element.play();
     } else {
       for (const node of layer.toneNodes) {
         try { node.start(); } catch {}
+      }
+      if (layer.pattern) {
+        const g = layer.pattern.out.gain, now = this.context.currentTime;
+        g.cancelScheduledValues(now);
+        g.setTargetAtTime(1, now, 0.12);
       }
       if (layer.source && !layer.toneNodes.includes(layer.source)) {
         try { layer.source.start(); } catch {}
@@ -294,7 +386,6 @@ export class QuietAudio {
     this.master.gain.cancelScheduledValues(now);
     this.master.gain.setTargetAtTime(0, now, 0.06);
     for (const layer of this.layers.values()) {
-      if(layer.sound.type==="pattern"){ layer.source.port.postMessage("pause"); continue; }
       if (layer.element) {
         layer.element.pause();
       } else if (layer.voice) {
@@ -319,6 +410,7 @@ export class QuietAudio {
         layer.inputGain.connect(layer.fader);
         if (layer.sound.audio) this.createBufferSource(layer);
         else if (layer.sound.type === "tone" || layer.sound.type === "drone" || layer.sound.type === "binaural") this.createTone(layer);
+        else if (layer.sound.type === "pattern") this.createPattern(layer);
         else this.createNoise(layer);
       }
     }
@@ -406,12 +498,12 @@ export class QuietAudio {
     }
     if (fade > 0) await new Promise((resolve) => setTimeout(resolve,fade*1000));
     layer.voice?.pause();
+    if (layer.pattern) for (const t of layer.pattern.timers) clearInterval(t);
     if (layer.element) { layer.element.pause(); layer.element.removeAttribute("src"); layer.element.load(); }
     else {
       for (const node of layer.toneNodes) { try { node.stop(); } catch {} }
       try { layer.source?.stop(); } catch {}
     }
-    if(layer.sound.type==="pattern"){layer.source.port.postMessage("stop");layer.source.disconnect();}
     layer.inputGain.disconnect(); layer.fader.disconnect(); layer.panner.disconnect();
     this.layers.delete(id);
   }

@@ -71,7 +71,7 @@ function renderLayerRows(){
         const describe=()=>caption.textContent=key==="carrier"?"Left carrier · "+layer.carrier+" Hz":key==="difference"?"Beat difference · "+layer.difference+" Hz":key==="speed"?"Pattern speed · "+layer.speed+"×":"Pattern depth · "+Math.round(layer.depth*100)+"%";
         slider.oninput=()=>{
           layer[key]=Number(slider.value);
-          layer.source.port.postMessage({speed:layer.speed,depth:layer.depth,base:layer.carrier,rate:layer.difference});
+          engine.updatePattern(layer);
           describe();
         };
         describe(); label.append(caption,slider); controls.append(label);
