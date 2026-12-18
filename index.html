@@ -25,6 +25,7 @@
         <button class="nav-item" data-screen-link="mix"><span class="nav-icon">◫</span><span>Mixer</span><span id="nav-layer-count" class="nav-count">0</span></button>
         <button class="nav-item" data-screen-link="sounds"><span class="nav-icon">▦</span><span>Sounds</span></button>
         <button class="nav-item" data-screen-link="saved"><span class="nav-icon">♡</span><span>Saved</span></button>
+        <button class="nav-item" data-screen-link="chakra"><span class="nav-icon">✦</span><span>Chakra Map</span></button>
       </nav>
       <div class="sidebar-bottom">
         <button class="nav-item" data-screen-link="settings"><span class="nav-icon">⚙</span><span>Settings</span></button>
@@ -184,11 +185,65 @@
         </div>
       </section>
 
+      <section class="screen" id="screen-chakra" aria-labelledby="chakra-title">
+        <div class="page-heading">
+          <div><p class="eyebrow">Your practice</p><h1 id="chakra-title">Chakra Map</h1><p class="subhead">Tap a glowing spot. Hear its tone. Read its saying.</p></div>
+        </div>
+        <div class="theme-row" id="chakra-char-row" role="group" aria-label="Choose your character"></div>
+        <div class="chakra-map-wrap">
+          <img id="chakra-img" src="assets/chakra/gnome.jpg" alt="Your chakra character">
+          <div id="chakra-spots"></div>
+        </div>
+        <div class="chakra-panel" id="chakra-panel" aria-live="polite">
+          <h2 id="chakra-panel-name">Your map is awake</h2>
+          <p id="chakra-panel-saying">Pick the spot that is calling. The tone is the reward for noticing.</p>
+          <p id="chakra-panel-personal"></p>
+          <p id="chakra-panel-mouth"></p>
+        </div>
+        <div class="chakra-revisit" id="chakra-revisit-banner" hidden>
+          <h2>Revisit the present</h2>
+          <p id="chakra-revisit-saying"></p>
+          <button class="outline-button" id="chakra-revisit-done" type="button">I am back</button>
+        </div>
+        <div class="settings-grid">
+          <article class="settings-card">
+            <div class="setting-copy"><h2>Revisit</h2><p>After a tap, one encouragement returns later, to bring you back to the present. Pick how much later.</p></div>
+            <div class="theme-row">
+              <button class="theme-pick" data-revisit-mins="10" type="button" aria-pressed="false">10 min</button>
+              <button class="theme-pick" data-revisit-mins="15" type="button" aria-pressed="false">15 min</button>
+              <button class="theme-pick" data-revisit-mins="20" type="button" aria-pressed="false">20 min</button>
+              <button class="theme-pick" data-revisit-mins="30" type="button" aria-pressed="false">30 min</button>
+            </div>
+            <p id="chakra-revisit-status"></p>
+          </article>
+          <article class="settings-card">
+            <div class="setting-copy"><h2>My words</h2><p>Your own line for a chakra. It shows with the saying whenever you tap that spot.</p></div>
+            <label>Chakra <select id="chakra-word-select" aria-label="Chakra for your words"></select></label>
+            <textarea id="chakra-word-text" rows="2" maxlength="200" placeholder="Your words for this chakra" aria-label="Your words for this chakra"></textarea>
+            <button class="outline-button" id="chakra-word-save" type="button">Save my words</button>
+            <p id="chakra-word-status"></p>
+          </article>
+        </div>
+        <style>
+          .chakra-map-wrap{position:relative;max-width:430px;margin:14px auto}
+          .chakra-map-wrap img{width:100%;display:block;border-radius:18px}
+          #chakra-spots{position:absolute;inset:0}
+          .chakra-spot{position:absolute;width:68px;height:68px;margin:-34px 0 0 -34px;border-radius:50%;border:2px solid var(--spot);background:radial-gradient(circle,var(--spot) 0 16%,transparent 68%);opacity:.92;cursor:pointer;padding:0}
+          .chakra-spot:active{opacity:1;transform:scale(1.08)}
+          .chakra-panel{max-width:430px;margin:10px auto;text-align:center}
+          .chakra-panel p{margin:6px 0}
+          #chakra-panel-personal{font-style:italic}
+          #chakra-panel-mouth{font-weight:600}
+          .chakra-revisit{max-width:430px;margin:14px auto;text-align:center;border:1px solid var(--spot,#8b5cf6);border-radius:18px;padding:14px}
+          #chakra-word-text{width:100%;margin:8px 0}
+        </style>
+      </section>
+
       <nav class="mobile-nav" aria-label="Main navigation">
         <button class="mobile-nav-item active" data-screen-link="listen"><span>◌</span><small>Home</small></button>
         <button class="mobile-nav-item" data-screen-link="mix"><span>◫<i id="mobile-layer-dot"></i></span><small>Mixer</small></button>
         <button class="mobile-nav-item" data-screen-link="sounds"><span>▦</span><small>Sounds</small></button>
-        <button class="mobile-nav-item" data-screen-link="saved"><span>♡</span><small>Saved</small></button>
+        <button class="mobile-nav-item" data-screen-link="saved"><span>♡</span><small>Saved</small></button><button class="mobile-nav-item" data-screen-link="chakra"><span>✦</span><small>Chakra</small></button>
         <button class="mobile-nav-item" data-screen-link="settings"><span>⚙</span><small>More</small></button>
       </nav>
     </main>
@@ -198,5 +253,6 @@
   <div class="toast-region" id="toast-region" aria-live="polite"></div>
   <div class="visually-hidden" id="playback-status" role="status" aria-live="polite"></div>
   <script type="module" src="./app.js"></script>
+  <script src="./chakra-map.js"></script>
 </body>
 </html>
