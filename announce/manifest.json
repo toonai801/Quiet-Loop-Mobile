@@ -1,0 +1,202 @@
+[
+  {
+    "file": "chakra-root.wav",
+    "text": "I am safe. I am grounded.",
+    "voice": "charles",
+    "seconds": 2.3,
+    "rms": 0.0542,
+    "peak": 0.561
+  },
+  {
+    "file": "chakra-sacral.wav",
+    "text": "I embrace pleasure. I create and flow.",
+    "voice": "charles",
+    "seconds": 2.87,
+    "rms": 0.0612,
+    "peak": 0.507
+  },
+  {
+    "file": "chakra-solar.wav",
+    "text": "I am strong. I choose my path.",
+    "voice": "charles",
+    "seconds": 2.79,
+    "rms": 0.0623,
+    "peak": 0.56
+  },
+  {
+    "file": "chakra-heart.wav",
+    "text": "I give and receive love. I am enough.",
+    "voice": "charles",
+    "seconds": 2.57,
+    "rms": 0.0618,
+    "peak": 0.505
+  },
+  {
+    "file": "chakra-throat.wav",
+    "text": "I speak my truth. I am heard.",
+    "voice": "charles",
+    "seconds": 2.73,
+    "rms": 0.053,
+    "peak": 0.469
+  },
+  {
+    "file": "chakra-thirdeye.wav",
+    "text": "I see clearly. I trust my intuition.",
+    "voice": "charles",
+    "seconds": 2.75,
+    "rms": 0.059,
+    "peak": 0.378
+  },
+  {
+    "file": "chakra-crown.wav",
+    "text": "I am connected. I trust the flow of life and the universe.",
+    "voice": "charles",
+    "seconds": 3.33,
+    "rms": 0.0737,
+    "peak": 0.566
+  },
+  {
+    "file": "mouth-00.wav",
+    "text": "Mouth shut, Scott. Not everybody deserves your words.",
+    "voice": "charles",
+    "seconds": 3.94,
+    "rms": 0.0816,
+    "peak": 0.71
+  },
+  {
+    "file": "mouth-01.wav",
+    "text": "Your silence is worth more than their noise.",
+    "voice": "charles",
+    "seconds": 2.07,
+    "rms": 0.1045,
+    "peak": 0.828
+  },
+  {
+    "file": "mouth-02.wav",
+    "text": "Keep it zipped. Save your words for people who have earned them.",
+    "voice": "charles",
+    "seconds": 3.31,
+    "rms": 0.094,
+    "peak": 0.693
+  },
+  {
+    "file": "mouth-03.wav",
+    "text": "Let them wonder. You do not owe anybody an explanation.",
+    "voice": "charles",
+    "seconds": 3.78,
+    "rms": 0.0813,
+    "peak": 0.545
+  },
+  {
+    "file": "mouth-04.wav",
+    "text": "Quiet Scott is powerful Scott.",
+    "voice": "charles",
+    "seconds": 1.57,
+    "rms": 0.0684,
+    "peak": 0.546
+  },
+  {
+    "file": "mouth-05.wav",
+    "text": "Your words are gold. Do not hand them out for free.",
+    "voice": "charles",
+    "seconds": 3.13,
+    "rms": 0.0905,
+    "peak": 0.663
+  },
+  {
+    "file": "mouth-06.wav",
+    "text": "Breathe first. Speak only if it serves you.",
+    "voice": "charles",
+    "seconds": 2.77,
+    "rms": 0.0779,
+    "peak": 0.549
+  },
+  {
+    "file": "mouth-07.wav",
+    "text": "Not every fool deserves an answer.",
+    "voice": "charles",
+    "seconds": 1.93,
+    "rms": 0.0909,
+    "peak": 0.653
+  },
+  {
+    "file": "mouth-08.wav",
+    "text": "Stay quiet, stay strong. They cannot steal what you do not say.",
+    "voice": "charles",
+    "seconds": 4.43,
+    "rms": 0.0684,
+    "peak": 0.486
+  },
+  {
+    "file": "mouth-09.wav",
+    "text": "Your tongue is yours. Guard it.",
+    "voice": "charles",
+    "seconds": 2.69,
+    "rms": 0.0674,
+    "peak": 0.495
+  },
+  {
+    "file": "mouth-10.wav",
+    "text": "Smile, nod, keep walking. That is enough.",
+    "voice": "charles",
+    "seconds": 4.12,
+    "rms": 0.0634,
+    "peak": 0.51
+  },
+  {
+    "file": "mouth-11.wav",
+    "text": "Save your breath for the people who matter.",
+    "voice": "charles",
+    "seconds": 1.92,
+    "rms": 0.0934,
+    "peak": 0.56
+  },
+  {
+    "file": "mouth-12.wav",
+    "text": "Silence cannot be quoted against you.",
+    "voice": "charles",
+    "seconds": 1.97,
+    "rms": 0.1064,
+    "peak": 0.831
+  },
+  {
+    "file": "mouth-13.wav",
+    "text": "You do not have to attend every argument you are invited to.",
+    "voice": "charles",
+    "seconds": 2.96,
+    "rms": 0.0924,
+    "peak": 0.656
+  },
+  {
+    "file": "mouth-14.wav",
+    "text": "Keep your words close today. They are precious.",
+    "voice": "charles",
+    "seconds": 2.88,
+    "rms": 0.0568,
+    "peak": 0.381
+  },
+  {
+    "file": "mouth-15.wav",
+    "text": "Quiet is a shield. Wear it.",
+    "voice": "charles",
+    "seconds": 2.23,
+    "rms": 0.0585,
+    "peak": 0.473
+  },
+  {
+    "file": "mouth-16.wav",
+    "text": "Let your work talk. You stay silent.",
+    "voice": "charles",
+    "seconds": 2.71,
+    "rms": 0.0773,
+    "peak": 0.617
+  },
+  {
+    "file": "mouth-17.wav",
+    "text": "Zip it with love, Scott. Your peace comes first.",
+    "voice": "charles",
+    "seconds": 2.92,
+    "rms": 0.0567,
+    "peak": 0.538
+  }
+]
