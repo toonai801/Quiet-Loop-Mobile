@@ -134,6 +134,10 @@
             <button class="outline-button" id="settings-slideshow">View slideshow</button>
           </article>
           <article class="settings-card">
+            <div class="setting-icon">&#128276;</div><div class="setting-copy"><h2>Announcements</h2><p id="announce-state">Announcements are off. Turn them on and Charles speaks your chakra sayings and mouth-shut lines at their times.</p></div>
+            <button class="outline-button" id="settings-announce-toggle">Turn announcements on</button>
+          </article>
+          <article class="settings-card">
             <div class="setting-icon">↻</div><div class="setting-copy"><h2>Updates</h2><p id="update-status">Quiet Loop checks for a newer version when you are online. Your sounds, mixes, settings, and license stay on this device.</p></div>
             <button class="outline-button" id="settings-update-check">Check for updates</button>
           </article>
@@ -254,5 +258,6 @@
   <div class="visually-hidden" id="playback-status" role="status" aria-live="polite"></div>
   <script type="module" src="./app.js"></script>
   <script src="./chakra-map.js"></script>
+<script src="./announce.js"></script>
 </body>
 </html>
